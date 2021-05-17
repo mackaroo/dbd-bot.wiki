@@ -9,9 +9,10 @@
   * [Perks](https://github.com/mackaroo/dbd-bot/wiki#perks)
   * [Status Effects](https://github.com/mackaroo/dbd-bot/wiki#status-effects)
   * [Misc.](https://github.com/mackaroo/dbd-bot/wiki#misc)
-* [Survivor Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#survivors)
-* [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#killers)
-* [Interactables (Props) Reference List]()
+* Reference Lists
+  * [Survivor Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#survivors)
+  * [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#killers)
+  * [Interactables (Props) Reference List]()
 
 ## Notes
 
