@@ -11,6 +11,7 @@
   * [Misc.](https://github.com/mackaroo/dbd-bot/wiki#misc)
 * [Survivor Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#survivors)
 * [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#killers)
+* [Interactables (Props) Reference List]()
 
 ## Notes
 
@@ -64,3 +65,5 @@
 |---------|-------------|---------|
 | `.hatch` | Explains when the **Hatch** will spawn during a Trial | `.hatch` |
 | `.items` | Lists and describes all unlockable **Survivor Items** | `.items` |
+| `.props` | Lists the in-game **Interactables (aka, Props)** | `.props` |
+| `.prop {prop-name}` | Gives in-depth description of the specified **Prop** | `.prop generator` |
