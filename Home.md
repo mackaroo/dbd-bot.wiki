@@ -1,5 +1,17 @@
 # Mack's Dead by Daylight Discord Bot
 
+## Table of Contents
+* [Important Info](https://github.com/mackaroo/dbd-bot/blob/main/README.md#notes)
+* [Commands](https://github.com/mackaroo/dbd-bot/blob/main/README.md#commands)
+  * [Characters](https://github.com/mackaroo/dbd-bot/blob/main/README.md#characters)
+  * [Add-ons](https://github.com/mackaroo/dbd-bot/blob/main/README.md#add-ons)
+  * [Emblems](https://github.com/mackaroo/dbd-bot/blob/main/README.md#emblems)
+  * [Perks](https://github.com/mackaroo/dbd-bot/blob/main/README.md#perks)
+  * [Status Effects](https://github.com/mackaroo/dbd-bot/blob/main/README.md#status-effects)
+  * [Misc.](https://github.com/mackaroo/dbd-bot/blob/main/README.md#misc)
+* [Survivor Reference List]()
+* [Killer Reference List]()
+
 ## Notes
 
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
