@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Survivors](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#survivors)
 * [Killers](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#killers)
-* [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#props)
+* [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#interactables)
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
@@ -61,7 +61,7 @@
 | ![Twins](https://imgur.com/PDJqsJc.png) | The Twins | `twins` |
 | ![Trickster](https://imgur.com/hWNcD58.png) | The Trickster | `trickster` |
 
-## Props (Interactables)
+## Interactables
 
 | Prop | Image |
 |------|-------|
