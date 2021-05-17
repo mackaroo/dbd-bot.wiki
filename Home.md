@@ -1,4 +1,4 @@
-# Mack's Dead by Daylight Discord Bot
+# Dead by Daylight Discord Bot
 ## Notes
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
 * Use the Killer's game name. 
