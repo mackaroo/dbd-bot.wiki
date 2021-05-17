@@ -28,3 +28,30 @@
 | Felix Richter | `felix` |
 | Élodie Rakoto | `elodie` |
 | Yun-Jin Lee | `yun-jin` |
+
+## Killers
+| Official Name | Discord Bot |
+|---------------|-------------|
+| The Trapper | `trapper` |
+| The Wraith | `wraith` |
+| The Hillbilly | `hillbilly` |
+| The Nurse | `nurse` |
+| The Shape | `shape` |
+| The Hag | `hag` |
+| The Doctor | `doctor` |
+| The Huntress | `huntress` |
+| The Cannibal | `cannibal` |
+| The Nightmare | `nightmare` |
+| The Pig | `pig` |
+| The Clown | `clown` |
+| The Spirit | `spirit` |
+| The Legion | `legion` |
+| The Plague | `plague` |
+| The Ghost Face | `ghost-face` |
+| The Demogorgon | `demogorgon` |
+| The Oni | `oni` |
+| The Deathslinger | `deathslinger` |
+| The Executioner | `executioner` |
+| The Blight | `blight` |
+| The Twins | `twins` |
+| The Trickster | `trickster` |
