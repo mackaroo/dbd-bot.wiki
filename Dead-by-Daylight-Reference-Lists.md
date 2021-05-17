@@ -32,29 +32,29 @@
 ## Killers
 | Portrait | Official Name | Discord Bot |
 |----------|---------------|-------------|
-| ![Dwight]() | The Trapper | `trapper` |
-| ![Dwight]() | The Wraith | `wraith` |
-| ![Dwight]() | The Hillbilly | `hillbilly` |
-| ![Dwight]() | The Nurse | `nurse` |
-| ![Dwight]() | The Shape | `shape` |
-| ![Dwight]() | The Hag | `hag` |
-| ![Dwight]() | The Doctor | `doctor` |
-| ![Dwight]() | The Huntress | `huntress` |
-| ![Dwight]() | The Cannibal | `cannibal` |
-| ![Dwight]() | The Nightmare | `nightmare` |
-| ![Dwight]() | The Pig | `pig` |
-| ![Dwight]() | The Clown | `clown` |
-| ![Dwight]() | The Spirit | `spirit` |
-| ![Dwight]() | The Legion | `legion` |
-| ![Dwight]() | The Plague | `plague` |
-| ![Dwight]() | The Ghost Face | `ghost-face` |
-| ![Dwight]() | The Demogorgon | `demogorgon` |
-| ![Dwight]() | The Oni | `oni` |
-| ![Dwight]() | The Deathslinger | `deathslinger` |
-| ![Dwight]() | The Executioner | `executioner` |
-| ![Dwight]() | The Blight | `blight` |
-| ![Dwight]() | The Twins | `twins` |
-| ![Dwight]() | The Trickster | `trickster` |
+| ![Trapper](https://imgur.com/YPNPtwT.png) | The Trapper | `trapper` |
+| ![Wraith](https://imgur.com/cejUqyi.png) | The Wraith | `wraith` |
+| ![Hillbilly](https://imgur.com/c6BsBC1.png) | The Hillbilly | `hillbilly` |
+| ![Nurse](https://imgur.com/EkUaei4.png) | The Nurse | `nurse` |
+| ![Shape](https://imgur.com/lbH9mMZ.png) | The Shape | `shape` |
+| ![Hag](https://imgur.com/aXyRVz8.png) | The Hag | `hag` |
+| ![Doctor](https://imgur.com/S5mtmBs.png) | The Doctor | `doctor` |
+| ![Huntress](https://imgur.com/F3Giuvo.png) | The Huntress | `huntress` |
+| ![Cannibal](https://imgur.com/ovZNZN9.png) | The Cannibal | `cannibal` |
+| ![Nightmare](https://imgur.com/mxemd7O.png) | The Nightmare | `nightmare` |
+| ![Pig](https://imgur.com/eGGA30D.png) | The Pig | `pig` |
+| ![Clown](https://imgur.com/m0L9WKL.png) | The Clown | `clown` |
+| ![Spirit](https://imgur.com/9ur83SJ.png) | The Spirit | `spirit` |
+| ![Legion](https://imgur.com/i5dd1cH.png) | The Legion | `legion` |
+| ![Plague](https://imgur.com/XGDFmDH.png) | The Plague | `plague` |
+| ![Ghost Face](https://imgur.com/1JNfWP5.png) | The Ghost Face | `ghost-face` |
+| ![Demogorgon](https://imgur.com/ZNnIzTe.png) | The Demogorgon | `demogorgon` |
+| ![Oni](https://imgur.com/aEeFv3h.png) | The Oni | `oni` |
+| ![Deathslinger](https://imgur.com/bUzH42I.png) | The Deathslinger | `deathslinger` |
+| ![Executioner](https://imgur.com/i28EPAc.png) | The Executioner | `executioner` |
+| ![Blight](https://imgur.com/GOZnf7m.png) | The Blight | `blight` |
+| ![Twins](https://imgur.com/PDJqsJc.png) | The Twins | `twins` |
+| ![Trickster](https://imgur.com/hWNcD58.png) | The Trickster | `trickster` |
 
 ## Props (Interactables)
 
