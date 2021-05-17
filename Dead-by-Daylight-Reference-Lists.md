@@ -55,3 +55,7 @@
 | The Blight | `blight` |
 | The Twins | `twins` |
 | The Trickster | `trickster` |
+
+## Props (Interactables)
+
+![Alarm Clocks](https://imgur.com/iwDSYZN)
