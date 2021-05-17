@@ -10,7 +10,7 @@
   * [Status Effects](https://github.com/mackaroo/dbd-bot/blob/main/README.md#status-effects)
   * [Misc.](https://github.com/mackaroo/dbd-bot/blob/main/README.md#misc)
 * [Survivor Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#survivors)
-* [Killer Reference List]()
+* [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#killers)
 
 ## Notes
 
