@@ -2,6 +2,7 @@
 * [Survivors](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#survivors)
 * [Killers](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#killers)
 * [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#interactables)
+* [Realms](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#realms)
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
