@@ -15,4 +15,4 @@
 | Command  | Description                  | Example  |
 |----------|------------------------------|----------|
 | `.addons {item}` | Lists the Item's available **Add-ons** | `.addons toolbox` |
-| `addons {killer}` | Lists the **Killer's Add-ons** | `.addons nurse` |
+| `.addons {killer}` | Lists the **Killer's Add-ons** | `.addons nurse` |
