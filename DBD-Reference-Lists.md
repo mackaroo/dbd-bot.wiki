@@ -87,12 +87,11 @@
 
 ## Realms
 
-| Realm | Image |
-|-------|-------|
-| MacMillan Estate | ![MacMillan Estate](https://imgur.com/60dbNrJ.png) |
-| Autohaven Wreckers | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) |
-| Coldwind Farm | ![Coldwind Farm](https://imgur.com/3DUc7JS.png) |
-| Crotus Prenn Asylum | ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png) |
+| Image | Realm | Image | Realm |
+|-------|-------|-------|-------|
+| ![MacMillan Estate](https://imgur.com/60dbNrJ.png) | MacMillan Estate | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) | Autohaven Wreckers |
+| ![Coldwind Farm](https://imgur.com/3DUc7JS.png) | Coldwind Farm | ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png) | Crotus Prenn Asylum |
+
 | Haddonfield | ![Haddonfield](https://imgur.com/Qoy29Rq.png) |
 | Backwater Swamp | ![Backwater Swamp](https://imgur.com/ZU1GGIO.png) |
 | Léry's Memorial Institute | ![Léry's Memorial Institute](https://imgur.com/VESKfnP.png) |
