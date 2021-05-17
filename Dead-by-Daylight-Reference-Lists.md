@@ -58,4 +58,7 @@
 
 ## Props (Interactables)
 
-![Alarm Clocks](https://imgur.com/iwDSYZN.png)
+| Prop | Image |
+|------|-------|
+| Alarm Clocks | ![Alarm Clocks](https://imgur.com/iwDSYZN.png)|
+
