@@ -83,3 +83,18 @@
 | Windows | ![Windows](https://imgur.com/CEVvvg8.png) |
 | Glyphs | ![Glyphs](https://imgur.com/96hLHBO.png) |
 | Visceral Cankers | ![Visceral Cankers](https://imgur.com/mb0SlA2.png) |
+
+## Realms
+
+| Realm | Image |
+|-------|-------|
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
+|| ![]() |
