@@ -1,14 +1,14 @@
 # Mack's Dead by Daylight Discord Bot
 
 ## Table of Contents
-* [Important Info](https://github.com/mackaroo/dbd-bot/blob/main/README.md#notes)
-* [Commands](https://github.com/mackaroo/dbd-bot/blob/main/README.md#commands)
-  * [Characters](https://github.com/mackaroo/dbd-bot/blob/main/README.md#characters)
-  * [Add-ons](https://github.com/mackaroo/dbd-bot/blob/main/README.md#add-ons)
-  * [Emblems](https://github.com/mackaroo/dbd-bot/blob/main/README.md#emblems)
-  * [Perks](https://github.com/mackaroo/dbd-bot/blob/main/README.md#perks)
-  * [Status Effects](https://github.com/mackaroo/dbd-bot/blob/main/README.md#status-effects)
-  * [Misc.](https://github.com/mackaroo/dbd-bot/blob/main/README.md#misc)
+* [Important Info](https://github.com/mackaroo/dbd-bot/wiki#notes)
+* [Commands](https://github.com/mackaroo/dbd-bot/wiki#commands)
+  * [Characters](https://github.com/mackaroo/dbd-bot/wiki#characters)
+  * [Add-ons](https://github.com/mackaroo/dbd-bot/wiki#add-ons)
+  * [Emblems](https://github.com/mackaroo/dbd-bot/wiki#emblems)
+  * [Perks](https://github.com/mackaroo/dbd-bot/wiki#perks)
+  * [Status Effects](https://github.com/mackaroo/dbd-bot/wiki#status-effects)
+  * [Misc.](https://github.com/mackaroo/dbd-bot/wiki#misc)
 * [Survivor Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#survivors)
 * [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Characters#killers)
 
