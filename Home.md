@@ -15,10 +15,7 @@
 ## Notes
 
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
-* Use the Killer's game name. 
-  * Michael Myers = The Shape
-  * Pyramid Head = The Executioner
-
+* Please use the Killer's official in-game name. (i.e. Michael Myers = The Shape)
 
 ## Commands
 
