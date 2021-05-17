@@ -1,5 +1,10 @@
 # Reference Lists
 
+## Table of Contents
+* [Survivors](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#survivors)
+* [Killers](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#killers)
+* [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#props)
+
 ## Survivors
 | Portrait | Official Name | Discord Bot |
 |----------|---------------|-------------|
