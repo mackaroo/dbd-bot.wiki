@@ -88,13 +88,18 @@
 
 | Realm | Image |
 |-------|-------|
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
-|| ![]() |
+| MacMillan Estate | ![MacMillan Estate](https://imgur.com/60dbNrJ.png) |
+| Autohaven Wreckers | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) |
+| Coldwind Farm | ![Coldwind Farm](https://imgur.com/3DUc7JS.png) |
+| Crotus Prenn Asylum | ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png) |
+| Haddonfield | ![Haddonfield](https://imgur.com/Qoy29Rq.png) |
+| Backwater Swamp | ![Backwater Swamp](https://imgur.com/ZU1GGIO.png) |
+| Léry's Memorial Institute | ![Léry's Memorial Institute](https://imgur.com/VESKfnP.png) |
+| Red Forest | ![Red Forest](https://imgur.com/c0i2YHK.png) |
+| Springwood | ![Springwood](https://imgur.com/7DV8bMH.png) |
+| Gideon Meat Plant | ![Gideon Meat Plant](https://imgur.com/0UPujg3.png) |
+| Yamaoka Estate | ![Yamaoka Estate](https://imgur.com/ZKCiznN.png) |
+| Ormond | ![Ormond](https://imgur.com/99hI1ez.png) |
+| Hawkins National Laboratory | ![Hawkins National Laboratory](https://imgur.com/AFRTaOg.png) |
+| Grave of Glenvale | ![Grave of Glenvale](https://imgur.com/1ApFZuw.png) |
+| Silent Hill (Realm) | ![Silent Hill](https://imgur.com/Xw49qls.png) |
