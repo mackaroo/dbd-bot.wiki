@@ -1,4 +1,4 @@
-# Dead by Daylight Reference Lists
+# Reference Lists
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
