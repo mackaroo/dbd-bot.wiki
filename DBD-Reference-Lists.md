@@ -136,3 +136,30 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | Image | Adept Yui | Escape with **** using only her Unique Perks: |
 | Image | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
 | Image | Adept Zarina | Escape with **** using only her Unique Perks: |
+
+### Adept Killer
+| Image | Name | Description |
+|-------|------|-------------|
+| Image | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Cannibal | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Clown | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Deathslinger | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Demogorgon | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Doctor | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Executioner | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Ghost Face | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Hag | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Hillbilly | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Huntress | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Legion | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Nightmare | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Nurse | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Oni | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Pig | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Plague | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Shape | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Spirit | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Trapper | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
