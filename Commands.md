@@ -1,11 +1,11 @@
 # Commands
 
-* [Characters]()
-* [Add-ons]()
-* [Emblems]()
-* [Perks]()
-* [Status Effects]()
-* [Misc.]()
+* [Characters](https://github.com/mackaroo/dbd-bot/wiki/Commands#characters)
+* [Add-ons](https://github.com/mackaroo/dbd-bot/wiki/Commands#add-ons)
+* [Emblems](https://github.com/mackaroo/dbd-bot/wiki/Commands#emblems)
+* [Perks](https://github.com/mackaroo/dbd-bot/wiki/Commands#perks)
+* [Status Effects](https://github.com/mackaroo/dbd-bot/wiki/Commands#status-effects)
+* [Misc.](https://github.com/mackaroo/dbd-bot/wiki/Commands#misc)
 
 ## Characters
 
