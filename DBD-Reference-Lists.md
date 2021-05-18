@@ -4,13 +4,13 @@
 * [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
 * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
 * [Achievements](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#achievements)
-  * Adept Survivor
-  * Adept Killer
-  * Hidden
-  * Map-Specific
-  * Survivor-Specific
-  * Killer-Specific
-  * Progression
+  * [Adept Survivor](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#adept-survivor)
+  * [Adept Killer](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#adept-killer)
+  * [Hidden](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#hidden)
+  * [Map-Specific](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#map-specific)
+  * [Survivor-Specific](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#survivor-specific)
+  * [Killer-Specific](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#killer-specific)
+  * [Progression](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#progression)
 
 # Survivors
 
