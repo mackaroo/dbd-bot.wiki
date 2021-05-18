@@ -7,9 +7,6 @@
   * Adept Survivor
   * Adept Killer
 
-Does this\
-cause a new line? 
-
 ## Survivors
 | Portrait | Official Name | Discord Bot |
 |----------|---------------|-------------|
@@ -116,7 +113,7 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 ### Adept Survivor
 | Image | Name | Description |
 |-------|------|-------------|
-| Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole |
+| Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole\newline within table? |
 | Image | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
 | Image | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
 | Image | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
