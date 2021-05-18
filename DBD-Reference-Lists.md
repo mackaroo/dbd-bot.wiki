@@ -6,6 +6,11 @@
 * [Achievements](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#achievements)
   * Adept Survivor
   * Adept Killer
+  * Hidden
+  * Map-Specific
+  * Survivor-Specific
+  * Killer-Specific
+  * Progression
 
 # Survivors
 
@@ -180,4 +185,17 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | Image | Name | Description |
 |-------|------|-------------|
 
-## Killer Specific
+## Killer-Specific
+
+| Image | Name | Description |
+|-------|------|-------------|
+
+## Survivor-Specific 
+
+| Image | Name | Description |
+|-------|------|-------------|
+
+## Progression
+
+| Image | Name | Description |
+|-------|------|-------------|
