@@ -1,5 +1,5 @@
 # Table of Contents
-* [Important Info](https://github.com/mackaroo/dbd-bot/wiki#notes)
+* [Important Info](https://github.com/mackaroo/dbd-bot/wiki#important-info)
 * [Commands](https://github.com/mackaroo/dbd-bot/wiki#commands)
   * [Characters](https://github.com/mackaroo/dbd-bot/wiki#characters)
   * [Add-ons](https://github.com/mackaroo/dbd-bot/wiki#add-ons)
@@ -13,7 +13,7 @@
   * [Interactables](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
   * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
 
-# Notes
+# Important Info
 
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
 * Please use the Killer's official in-game name. (i.e. Michael Myers = The Shape)
