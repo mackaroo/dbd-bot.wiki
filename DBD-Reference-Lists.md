@@ -109,7 +109,8 @@
 There are currently **167** obtainable **Achievements** featured on the Steam (PC) version of *Dead by Daylight*.
 
 ### Adept Survivor
-
+| Image | Name | Description |
+|-------|------|-------------|
 | Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole |
 | Image | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
 
