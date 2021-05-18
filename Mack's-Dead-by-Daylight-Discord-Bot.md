@@ -1,6 +1,4 @@
-# Mack's Dead by Daylight Discord Bot
-
-## Table of Contents
+# Table of Contents
 * [Important Info](https://github.com/mackaroo/dbd-bot/wiki#notes)
 * [Commands](https://github.com/mackaroo/dbd-bot/wiki#commands)
   * [Characters](https://github.com/mackaroo/dbd-bot/wiki#characters)
@@ -14,14 +12,14 @@
   * [Killer Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#killers)
   * [Interactables (Props) Reference List](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists#interactables)
 
-## Notes
+# Notes
 
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
 * Please use the Killer's official in-game name. (i.e. Michael Myers = The Shape)
 
-## Commands
+# Commands
 
-### Characters
+## Characters
 
 | Command  | Description                  | Example  |
 |----------|------------------------------|----------|
@@ -36,14 +34,14 @@
 | `.addons {item}` | Lists the Item's available **Add-ons** | `.addons toolbox` |
 | `addons {killer}` | Lists the **Killer's Add-ons** | `.addons nurse` |
 
-### Emblems
+## Emblems
 
 | Command | Description | Example |
 |---------|-------------|---------|
 | `.emblems` | Lists every **Survivor & Killer Emblem** | `.emblems` |
 | `.emblem {emblem name}`| Gives the description and in-depth explanation on the specified **Emblem** | `.emblem lightbringer` |
 
-### Perks
+## Perks
 
 | Command | Description | Example |
 |---------|-------------|---------|
@@ -53,14 +51,14 @@
 | `.hex` | Lists and describes each **Hex Perk** | `.hex` |
 | `.random {s}/{k}` | Returns a random **4 Perk combo build** for Survivor (s) or Killer (k) | `.random s` `.random k` |
 
-### Status Effects
+## Status Effects
 
 | Command | Description | Example |
 |---------|-------------|---------|
 | `.status-effects` | Lists and explains all **Status Effects** seen on the in-game HUD | `.status-effects` |
 | `.{status-effect}` | Describes the specified **Status Effect** in detail | `.exposed` |
 
-### Misc.
+## Misc.
 
 | Command | Description | Example |
 |---------|-------------|---------|
