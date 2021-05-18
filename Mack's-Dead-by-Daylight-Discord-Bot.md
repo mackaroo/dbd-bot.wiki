@@ -10,7 +10,7 @@
 * [Reference Lists](https://github.com/mackaroo/dbd-bot/wiki/Dead-by-Daylight-Reference-Lists)
   * [Survivors](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#survivors)
   * [Killers](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#killers)
-  * [Interactables](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables
+  * [Interactables](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
   * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
 
 # Notes
