@@ -7,7 +7,8 @@
   * Adept Survivor
   * Adept Killer
 
-## Survivors
+# Survivors
+
 | Portrait | Official Name | Discord Bot |
 |----------|---------------|-------------|
 | ![Dwight](https://imgur.com/JR036vJ.png) | Dwight Fairfield | `dwight` |
@@ -38,7 +39,8 @@
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
-## Killers
+# Killers
+
 | Portrait | Official Name | Discord Bot |
 |----------|---------------|-------------|
 | ![Trapper](https://imgur.com/YPNPtwT.png) | The Trapper | `trapper` |
@@ -67,7 +69,7 @@
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
-## Interactables
+# Interactables
 
 | Prop | Image |
 |------|-------|
@@ -94,7 +96,7 @@
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
-## Realms
+# Realms
 
 
 | Image  |            Realm            | Image |       Realm        | Image |        Realm        |
@@ -107,13 +109,14 @@
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
-## Achievements
+# Achievements
 There are currently **167** obtainable **Achievements** featured on the Steam (PC) version of *Dead by Daylight*.
 
-### Adept Survivor
+## Adept Survivor
+
 | Image | Name | Description |
 |-------|------|-------------|
-| Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole<br/>newline within table? |
+| Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole |
 | Image | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
 | Image | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
 | Image | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
@@ -139,7 +142,8 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | Image | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
 | Image | Adept Zarina | Escape with **** using only her Unique Perks: |
 
-### Adept Killer
+## Adept Killer
+
 | Image | Name | Description |
 |-------|------|-------------|
 | Image | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
@@ -165,3 +169,15 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | Image | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
 | Image | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
 | Image | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+
+## Hidden
+
+| Image | Name | Description |
+|-------|------|-------------|
+
+## Map-Specific
+
+| Image | Name | Description |
+|-------|------|-------------|
+
+## Killer Specific
