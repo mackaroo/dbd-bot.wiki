@@ -14,8 +14,8 @@
 
 # Survivors
 
-| Portrait | Official Name | Discord Bot |
-|----------|---------------|-------------|
+| Portrait | Official Name | Discord Bot Alias | 
+| :------: | :-----------: | :--------------:  |
 | ![Dwight](https://imgur.com/JR036vJ.png) | Dwight Fairfield | `dwight` |
 | ![Meg](https://imgur.com/G83WZjw.png) | Meg Thomas | `meg` |
 | ![Claudette](https://imgur.com/Pw60B5v.png) | Claudette Morel | `claudette` |
@@ -46,7 +46,7 @@
 
 # Killers
 
-| Portrait | Official Name | Discord Bot |
+| Portrait | Official Name | Discord Bot Alias |
 |----------|---------------|-------------|
 | ![Trapper](https://imgur.com/YPNPtwT.png) | The Trapper | `trapper` |
 | ![Wraith](https://imgur.com/cejUqyi.png) | The Wraith | `wraith` |

@@ -1,5 +1,5 @@
 # Commands
-Test
+
 * [Characters](https://github.com/mackaroo/dbd-bot/wiki/Commands#characters)
 * [Add-ons](https://github.com/mackaroo/dbd-bot/wiki/Commands#add-ons)
 * [Emblems](https://github.com/mackaroo/dbd-bot/wiki/Commands#emblems)
