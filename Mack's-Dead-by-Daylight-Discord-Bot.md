@@ -27,7 +27,7 @@
 | `.survivors` | List of all playable **Survivors** | `.survivors` |
 | `.killer {killer-name}` | Gives information about the **Killer** | `.killer trapper` |
 
-### Add-ons
+## Add-ons
 
 | Command  | Description                  | Example  |
 |----------|------------------------------|----------|
