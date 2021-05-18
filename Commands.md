@@ -1,5 +1,12 @@
 # Commands
 
+* [Characters]()
+* [Add-ons]()
+* [Emblems]()
+* [Perks]()
+* [Status Effects]()
+* [Misc.]()
+
 ## Characters
 
 | Command  | Description                  | Example  |
