@@ -113,4 +113,26 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 |-------|------|-------------|
 | Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole |
 | Image | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
-
+| Image | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
+| Image | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
+| Image | Adept Cheryl | Escape with **** using only her Unique Perks: |
+| Image | Adept Claudette | Escape with **** using only her Unique Perks: |
+| Image | Adept David | Escape with **** using only his Unique Perks: |
+| Image | Adept Dwight | Escape with **** using only his Unique Perks: |
+| Image | Adept Élodie | Escape with **** using only her Unique Perks: |
+| Image | Adept Felix | Escape with **** using only his Unique Perks: |
+| Image | Adept Jake | Escape with **** using only his Unique Perks: |
+| Image | Adept Jane | Escape with **** using only her Unique Perks: |
+| Image | Adept Jeff | Escape with **** using only his Unique Perks: |
+| Image | Adept Kate | Escape with **** using only her Unique Perks: |
+| Image | Adept Laurie | Escape with **** using only her Unique Perks: |
+| Image | Adept Meg | Escape with **** using only her Unique Perks: |
+| Image | Adept Min | Escape with **** using only her Unique Perks: |
+| Image | Adept Nancy | Escape with **** using only her Unique Perks: |
+| Image | Adept Nea | Escape with **** using only her Unique Perks: |
+| Image | Adept Quentin | Escape with **** using only his Unique Perks: |
+| Image | Adept Steve | Escape with **** using only his Unique Perks: |
+| Image | Adept Tapp | Escape with **** using only his Unique Perks: |
+| Image | Adept Yui | Escape with **** using only her Unique Perks: |
+| Image | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
+| Image | Adept Zarina | Escape with **** using only her Unique Perks: |
