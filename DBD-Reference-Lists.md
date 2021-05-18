@@ -3,7 +3,7 @@
 * [Killers](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#killers)
 * [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
 * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
-* [Achievements](https://github.com/mackaroo/dbd-bot/wiki/Commands#achievements)
+* [Achievements](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#achievements)
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
