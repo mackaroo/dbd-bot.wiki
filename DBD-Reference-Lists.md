@@ -4,6 +4,8 @@
 * [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
 * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
 * [Achievements](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#achievements)
+  * Adept Survivor
+  * Adept Killer
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
