@@ -3,6 +3,7 @@
 * [Killers](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#killers)
 * [Interactables (Props)](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#interactables)
 * [Realms](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#realms)
+* [Achievements](https://github.com/mackaroo/dbd-bot/wiki/Commands#achievements)
 
 ## Survivors
 | Portrait | Official Name | Discord Bot |
@@ -102,6 +103,9 @@
 | ![Gideon Meat Plant](https://imgur.com/0UPujg3.png)  | Gideon Meat Plant           | ![Yamaoka Estate](https://imgur.com/ZKCiznN.png) | Yamaoka Estate     | ![Ormond](https://imgur.com/99hI1ez.png) | Ormond              |
 | ![Hawkins National Laboratory](https://imgur.com/AFRTaOg.png)  | Hawkins National Laboratory | ![Grave of Glenvale](https://imgur.com/1ApFZuw.png) | Grave of Glenvale  | ![Silent Hill](https://imgur.com/Xw49qls.png) | Silent Hill (Realm) |
 
-
-
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
+
+## Achievements
+There are currently **167** obtainable **Achievements** featured on the Steam (PC) version of *Dead by Daylight*.
+
+
