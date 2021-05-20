@@ -14,33 +14,33 @@
 
 # Survivors
 
-| Portrait | Official Name | Discord Bot Alias | 
-| :------: | :-----------: | :--------------:  |
-| ![Dwight](https://imgur.com/JR036vJ.png) | Dwight Fairfield | `dwight` |
-| ![Meg](https://imgur.com/G83WZjw.png) | Meg Thomas | `meg` |
-| ![Claudette](https://imgur.com/Pw60B5v.png) | Claudette Morel | `claudette` |
-| ![Jake](https://imgur.com/SfePMpN.png) | Jake Park | `jake` |
-| ![Nea](https://imgur.com/i9r06CZ.png) | Nea Karlsson | `nea` |
-| ![Laurie](https://imgur.com/A3njdQX.png) | Laurie Strode | `laurie` |
-| ![Ace](https://imgur.com/WDmdyPv.png) | Ace Visconti | `ace` |
-| ![Bill](https://imgur.com/Z5IDYRw.png) | William "Bill" Overbeck | `bill` |
-| ![Feng](https://imgur.com/wlGEYJy.png) | Feng Min | `feng` |
-| ![David](https://imgur.com/yF4Qezw.png) | David King | `david` |
-| ![Quentin](https://imgur.com/NaJJurO.png) | Quentin Smith | `quentin` |
-| ![Tapp](https://imgur.com/cw66uRS.png) | David Tapp | `tapp` |
-| ![Kate](https://imgur.com/3mhJZ99.png) | Kate Denson | `kate` |
-| ![Adam](https://imgur.com/CVQGi2Y.png) | Adam Francis | `adam` |
-| ![Jeff](https://imgur.com/E036zbr.png) | Jeff Johansen | `jeff` |
-| ![Jane](https://imgur.com/9A4uYlr.png) | Jane Romero | `jane` |
-| ![Ash](https://imgur.com/NDPoGH2.png) | Ash Williams | `ash` |
-| ![Nancy](https://imgur.com/xqrEmwa.png) | Nancy Wheeler | `nancy` |
-| ![Steve](https://imgur.com/nrJLdgj.png) | Steve Harrington | `steve` |
-| ![Yui](https://imgur.com/uB8ExUm.png) | Yui Kimura | `yui` |
-| ![Zarina](https://imgur.com/lD0WzfH.png) | Zarina Kassir | `zarina` |
-| ![Cheryl](https://imgur.com/ga7at48.png) | Cheryl Mason | `cheryl` |
-| ![Felix](https://imgur.com/xSaoAVQ.png) | Felix Richter | `felix` |
-| ![Elodie](https://imgur.com/np7deOY.png) | Élodie Rakoto | `elodie` |
-| ![Yun-Jin](https://imgur.com/CovLWpq.png) | Yun-Jin Lee | `yun-jin` |
+| Portrait                                    | Official Name           | Discord Bot Alias | 
+| :-----------------------------------------: | :---------------------: | :--------------:  |
+| ![Dwight](https://imgur.com/JR036vJ.png)    | Dwight Fairfield        | `dwight`          |
+| ![Meg](https://imgur.com/G83WZjw.png)       | Meg Thomas              | `meg`             | 
+| ![Claudette](https://imgur.com/Pw60B5v.png) | Claudette Morel         | `claudette`       |
+| ![Jake](https://imgur.com/SfePMpN.png)      | Jake Park               | `jake`            |
+| ![Nea](https://imgur.com/i9r06CZ.png)       | Nea Karlsson            | `nea`             | 
+| ![Laurie](https://imgur.com/A3njdQX.png)    | Laurie Strode           | `laurie`          |
+| ![Ace](https://imgur.com/WDmdyPv.png)       | Ace Visconti            | `ace`             | 
+| ![Bill](https://imgur.com/Z5IDYRw.png)      | William "Bill" Overbeck | `bill`            |
+| ![Feng](https://imgur.com/wlGEYJy.png)      | Feng Min                | `feng`            |
+| ![David](https://imgur.com/yF4Qezw.png)     | David King              | `david`           |
+| ![Quentin](https://imgur.com/NaJJurO.png)   | Quentin Smith           | `quentin`         |
+| ![Tapp](https://imgur.com/cw66uRS.png)      | David Tapp              | `tapp`            |
+| ![Kate](https://imgur.com/3mhJZ99.png)      | Kate Denson             | `kate`            |
+| ![Adam](https://imgur.com/CVQGi2Y.png)      | Adam Francis            | `adam`            |
+| ![Jeff](https://imgur.com/E036zbr.png)      | Jeff Johansen           | `jeff`            |
+| ![Jane](https://imgur.com/9A4uYlr.png)      | Jane Romero             | `jane`            |
+| ![Ash](https://imgur.com/NDPoGH2.png)       | Ash Williams            | `ash`             |
+| ![Nancy](https://imgur.com/xqrEmwa.png)     | Nancy Wheeler           | `nancy`           |
+| ![Steve](https://imgur.com/nrJLdgj.png)     | Steve Harrington        | `steve`           |
+| ![Yui](https://imgur.com/uB8ExUm.png)       | Yui Kimura              | `yui`             |
+| ![Zarina](https://imgur.com/lD0WzfH.png)    | Zarina Kassir           | `zarina`          |
+| ![Cheryl](https://imgur.com/ga7at48.png)    | Cheryl Mason            | `cheryl`          |
+| ![Felix](https://imgur.com/xSaoAVQ.png)     | Felix Richter           | `felix`           |
+| ![Elodie](https://imgur.com/np7deOY.png)    | Élodie Rakoto           | `elodie`          |
+| ![Yun-Jin](https://imgur.com/CovLWpq.png)   | Yun-Jin Lee             | `yun-jin`         |
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
