@@ -119,83 +119,221 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Adept Survivor
 
-| Image |      Achievement      | Description |
-|-------|------|-------------|
+| Image | Achievement | Description |
+|-------|-------------|-------------|
 | ![Adept Ace](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: <br/>• Open-Handed <br/>• Up the Ante <br/>• Ace in the Hole |
-| ![]() | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
-| ![]() | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
-| ![]() | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
-| ![]() | Adept Cheryl | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Claudette | Escape with **** using only her Unique Perks: |
-| ![]() | Adept David | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Dwight | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Élodie | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Felix | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Jake | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Jane | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Jeff | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Kate | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Laurie | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Meg | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Min | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Nancy | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Nea | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Quentin | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Steve | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Tapp | Escape with **** using only his Unique Perks: |
-| ![]() | Adept Yui | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
-| ![]() | Adept Zarina | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
+| ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
+| ![](https://imgur.com/sNLSFFK.png) | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
+| ![](https://imgur.com/2fFSqHh.png) | Adept Cheryl | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/9G4aVPs.png) | Adept Claudette | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/5S1T2KW.png) | Adept David | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/fH4v32l.png) | Adept Dwight | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/IlqsDud.png) | Adept Élodie | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/MqiGUxI.png) | Adept Felix | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/Jj9EEKK.png) | Adept Jake | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/ytInTEF.png) | Adept Jane | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/p0777Hl.png) | Adept Jeff | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/skiIAX5.png) | Adept Laurie | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/4Fz7PHb.png) | Adept Min | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/6srLoHW.png) | Adept Nancy | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/hPGMqlv.png) | Adept Nea | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/dSrzIHX.png) | Adept Quentin | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/Je2EBkJ.png) | Adept Steve | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/HN130v4.png) | Adept Tapp | Escape with **** using only his Unique Perks: |
+| ![](https://imgur.com/Z9NnAnm.png) | Adept Yui | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/gd82voS.png) | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
+| ![](https://imgur.com/GQ3j548.png) | Adept Zarina | Escape with **** using only her Unique Perks: |
 
 ## Adept Killer
 
-| Image | Name | Description |
-|-------|------|-------------|
-| ![]() | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Cannibal | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Clown | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Deathslinger | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Demogorgon | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Doctor | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Executioner | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Ghost Face | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Hag | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Hillbilly | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Huntress | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Legion | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Nightmare | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Nurse | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Oni | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Pig | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Plague | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Shape | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Spirit | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Trapper | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| ![]() | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/7MzDTUe.png) | Adept Deathslinger | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/ZeydOKo.png) | Adept Demogorgon | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/eRhsJGR.png) | Adept Doctor | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/WVEI9Oy.png) | Adept Executioner | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/j1BaQVV.png) | Adept Ghost Face | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/mcpISmb.png) | Adept Hag | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/JtzJ0ok.png) | Adept Hillbilly | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/hUju1A2.png) | Adept Huntress | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/YPhK5Fo.png) | Adept Legion | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/MYwcQXw.png) | Adept Nightmare | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/yZoLHs1.png) | Adept Nurse | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/PR1no31.png) | Adept Oni | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/UI3nSeF.png) | Adept Pig | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/AyoTWMO.png) | Adept Plague | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/9oDpoRg.png) | Adept Shape | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/oo9KvTJ.png) | Adept Spirit | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/vQ0NViA.png) | Adept Trapper | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/cXqaLHe.png) | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/Xk84XLW.png) | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![](https://imgur.com/4dxCy6X.png) | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
 
 ## Hidden
 
-| Image | Name | Description |
-|-------|------|-------------|
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape ||
+| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape ||
+| ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth ||
+| ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face ||
+| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands ||
+| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? ||
 
 ## Map-Specific
 
-| Image | Name | Description |
-|-------|------|-------------|
-
-## Killer-Specific
-
-| Image | Name | Description |
-|-------|------|-------------|
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![](https://imgur.com/HQiQGRs.png) | All Aboard ||
+| ![](https://imgur.com/Rej2qJi.png) | Ancestor's Rite ||
+| ![](https://imgur.com/Kmt9eXD.png) | Campbell's Chapel Legacy ||
+| ![](https://imgur.com/cY2RFqk.png) | Cherish Your Life ||
+| ![](https://imgur.com/fN4mGbE.png) | Classy Act ||
+| ![](https://imgur.com/vw7imdX.png) | Cottage Owner ||
+| ![](https://imgur.com/14dW5WR.png) | Grim Pilgrimage ||
+| ![](https://imgur.com/Pu2LYxT.png) | Haemophobia ||
+| ![](https://imgur.com/DbbvjWa.png) | House of Pain ||
+| ![](https://imgur.com/r8dQ0X2.png) | Old West Oasis ||
+| ![](https://imgur.com/WvBR7ub.png) | Shock Therapy ||
+| ![](https://imgur.com/kJiLd7Q.png) | Shrine Apparatus ||
+| ![](https://imgur.com/EFor8pP.png) | So Alone ||
+| ![](https://imgur.com/2Kx95N9.png) | Unforgettable Getaway ||
 
 ## Survivor-Specific 
 
-| Image | Name | Description |
-|-------|------|-------------|
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+| ![]() |||
+
+## Killer-Specific
+
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![](https://imgur.com/NHEhaxf.png) | A Bite for The Entity ||
+| ![](https://imgur.com/2IDNIR5.png) | A Feast for The Entity ||
+| ![](https://imgur.com/KInKmSv.png) | Apt Killer ||
+| ![](https://imgur.com/p5TCncs.png) | Bloodbath ||
+| ![](https://imgur.com/gsfWEZ9.png) | Bound and Downed ||
+| ![](https://imgur.com/NjWWiik.png) | Broken Bodies ||
+| ![](https://imgur.com/0JvhaR8.png) | Butcherin' ||
+| ![](https://imgur.com/df4CM8d.png) | Cleansed in Agony ||
+| ![](https://imgur.com/IzloueT.png) | Conniption ||
+| ![](https://imgur.com/ByupQw2.png) | Cripple Them All ||
+| ![](https://imgur.com/V68ZQ3Z.png) | Death of Ignorance ||
+| ![](https://imgur.com/9J8etAq.png) | Denied! ||
+| ![](https://imgur.com/kFBT5CO.png) | Deranged Pursuit ||
+| ![](https://imgur.com/hEp2R3c.png) | Devoted Gatekeeping ||
+| ![](https://imgur.com/h10ACFN.png) | Dream Master ||
+| ![](https://imgur.com/FqSE9r5.png) | End of Days ||
+| ![](https://imgur.com/JWSuqTb.png) | Even Punishment ||
+| ![](https://imgur.com/ZjLV9Z2.png) | Evil Incarnate ||
+| ![](https://imgur.com/0M5a8pb.png) | Expert Killer ||
+| ![](https://imgur.com/hHi4dPq.png) | From the Void She Kills ||
+| ![](https://imgur.com/yeY3JmB.png) | Game Over ||
+| ![](https://imgur.com/aPS8Gqm.png) | Heavy Burden ||
+| ![](https://imgur.com/ilOSZ8g.png) | Holiday Get-Together ||
+| ![](https://imgur.com/C194QTK.png) | I See You ||
+| ![](https://imgur.com/ova4U3d.png) | I Want to Play a Game ||
+| ![](https://imgur.com/DyiSFm5.png) | In the Void She Walks ||
+| ![](https://imgur.com/JeqLnYp.png) | Jump Scares ||
+| ![](https://imgur.com/PTnWScH.png) | Legendary Killer ||
+| ![](https://imgur.com/KtYB7VD.png) | Mad House ||
+| ![](https://imgur.com/j5UthCU.png) | Master Killer ||
+| ![](https://imgur.com/BAjhEf3.png) | Multi-Tasker ||
+| ![](https://imgur.com/jsY367y.png) | One Thousand Cuts ||
+| ![](https://imgur.com/hBAgWWh.png) | Outrage ||
+| ![](https://imgur.com/5Ow93gz.png) | Party Crasher ||
+| ![](https://imgur.com/3MDBmBV.png) | Perfect Killing ||
+| ![](https://imgur.com/j4yfx9u.png) | Quick Draw ||
+| ![](https://imgur.com/tUDjXsO.png) | Savage Take-Down ||
+| ![](https://imgur.com/XHeQvzI.png) | Serial Killer ||
+| ![](https://imgur.com/9Y4HWwd.png) | Shocking Treatment ||
+| ![](https://imgur.com/nG9wPPG.png) | Silent Approach ||
+| ![](https://imgur.com/1LKGcoN.png) | Skilled Huntress ||
+| ![](https://imgur.com/H8ovAYw.png) | Smoked ||
+| ![](https://imgur.com/wH8vz4a.png) | Speed Kills ||
+| ![](https://imgur.com/JGHoKl5.png) | Swirling Death ||
+| ![](https://imgur.com/Dficc2J.png) | Tag Team ||
+| ![](https://imgur.com/NzRjAkQ.png) | Terminal Illness ||
+| ![](https://imgur.com/asTDL3R.png) | Texas BBQ ||
+| ![](https://imgur.com/RdpShE1.png) | The Grand Sacrifice ||
+| ![](https://imgur.com/PJzsJXv.png) | The Grind ||
+| ![](https://imgur.com/9FG8aN9.png) | The Man Behind the Bush ||
+| ![](https://imgur.com/ogTTVdc.png) | Totally Vulnerable ||
+| ![](https://imgur.com/lggzPDL.png) | Triggered ||
 
 ## Progression
 
-| Image | Name | Description |
-|-------|------|-------------|
+| Image | Achievement | Description |
+|-------|-------------|-------------|
+| ![](https://imgur.com/Okw6D6x.png) | Bloody Millionaire ||
+| ![](https://imgur.com/XoD4Ba4.png) | Getting the Hang of It ||
+| ![](https://imgur.com/7idhp3p.png) | Gifts for The Fog ||
+| ![](https://imgur.com/1yXi961.png) | Happy Holidays ||
+| ![](https://imgur.com/3l7alfb.png) | I ||
+| ![](https://imgur.com/0HDjaCg.png) | II ||
+| ![](https://imgur.com/nLeMOep.png) | III ||
+| ![](https://imgur.com/MSGc45u.png) | III-50 ||
+| ![](https://imgur.com/FdIdW7Y.png) | It Wakes ||
+| ![](https://imgur.com/LxAiJfA.png) | Not Half Bad ||
+| ![](https://imgur.com/LW2UK9L.png) | Skillful ||
+| ![](https://imgur.com/LAX7FSN.png) | Zealous ||
