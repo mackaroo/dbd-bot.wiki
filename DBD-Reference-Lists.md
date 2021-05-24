@@ -76,7 +76,7 @@
 
 # Interactables
 
-| Prop | Image |
+| Prop |  |
 |------|-------|
 | Alarm Clocks | ![Alarm Clocks](https://imgur.com/iwDSYZN.png) |
 | Bear Traps | ![Bear Traps](https://imgur.com/0wOv4o0.png) |
@@ -104,7 +104,7 @@
 # Realms
 
 
-| Image  | Realm | Image | Realm | Image | Realm |
+|   | Realm |  | Realm |  | Realm |
 |--------|-------|-------|-------|-------|-------|
 | ![MacMillan Estate](https://imgur.com/60dbNrJ.png) | [MacMillan Estate](https://deadbydaylight.fandom.com/wiki/MacMillan_Estate) | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) | [Autohaven Wreckers](https://deadbydaylight.fandom.com/wiki/Autohaven_Wreckers) | ![Coldwind Farm](https://imgur.com/3DUc7JS.png) | [Coldwind Farm](https://deadbydaylight.fandom.com/wiki/Coldwind_Farm) |
 | ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png) | [Crotus Prenn Asylum](https://deadbydaylight.fandom.com/wiki/Crotus_Prenn_Asylum) | ![Haddonfield](https://imgur.com/Qoy29Rq.png) | [Haddonfield](https://deadbydaylight.fandom.com/wiki/Haddonfield) | ![Backwater Swamp](https://imgur.com/ZU1GGIO.png) | [Backwater Swamp](https://deadbydaylight.fandom.com/wiki/Backwater_Swamp) |
@@ -121,59 +121,59 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Name | Description |
 |-------|------|-------------|
-| Image | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: Open-Handed, Up the Ante & Ace in the Hole |
-| Image | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
-| Image | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
-| Image | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
-| Image | Adept Cheryl | Escape with **** using only her Unique Perks: |
-| Image | Adept Claudette | Escape with **** using only her Unique Perks: |
-| Image | Adept David | Escape with **** using only his Unique Perks: |
-| Image | Adept Dwight | Escape with **** using only his Unique Perks: |
-| Image | Adept Élodie | Escape with **** using only her Unique Perks: |
-| Image | Adept Felix | Escape with **** using only his Unique Perks: |
-| Image | Adept Jake | Escape with **** using only his Unique Perks: |
-| Image | Adept Jane | Escape with **** using only her Unique Perks: |
-| Image | Adept Jeff | Escape with **** using only his Unique Perks: |
-| Image | Adept Kate | Escape with **** using only her Unique Perks: |
-| Image | Adept Laurie | Escape with **** using only her Unique Perks: |
-| Image | Adept Meg | Escape with **** using only her Unique Perks: |
-| Image | Adept Min | Escape with **** using only her Unique Perks: |
-| Image | Adept Nancy | Escape with **** using only her Unique Perks: |
-| Image | Adept Nea | Escape with **** using only her Unique Perks: |
-| Image | Adept Quentin | Escape with **** using only his Unique Perks: |
-| Image | Adept Steve | Escape with **** using only his Unique Perks: |
-| Image | Adept Tapp | Escape with **** using only his Unique Perks: |
-| Image | Adept Yui | Escape with **** using only her Unique Perks: |
-| Image | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
-| Image | Adept Zarina | Escape with **** using only her Unique Perks: |
+| ![Adept Ace](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:</br>• Open-Handed</br>• Up the Ante</br>• Ace in the Hole ![Ace in the Hole](https://imgur.com/qQTaLlw.png) |
+| ![]() | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
+| ![]() | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
+| ![]() | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
+| ![]() | Adept Cheryl | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Claudette | Escape with **** using only her Unique Perks: |
+| ![]() | Adept David | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Dwight | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Élodie | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Felix | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Jake | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Jane | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Jeff | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Kate | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Laurie | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Meg | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Min | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Nancy | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Nea | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Quentin | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Steve | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Tapp | Escape with **** using only his Unique Perks: |
+| ![]() | Adept Yui | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Yun-Jin | Escape with **** using only her Unique Perks: |
+| ![]() | Adept Zarina | Escape with **** using only her Unique Perks: |
 
 ## Adept Killer
 
 | Image | Name | Description |
 |-------|------|-------------|
-| Image | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Cannibal | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Clown | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Deathslinger | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Demogorgon | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Doctor | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Executioner | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Ghost Face | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Hag | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Hillbilly | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Huntress | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Legion | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Nightmare | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Nurse | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Oni | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Pig | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Plague | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Shape | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Spirit | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Trapper | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
-| Image | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Blight | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Cannibal | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Clown | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Deathslinger | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Demogorgon | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Doctor | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Executioner | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Ghost Face | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Hag | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Hillbilly | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Huntress | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Legion | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Nightmare | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Nurse | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Oni | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Pig | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Plague | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Shape | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Spirit | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Trapper | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Twins | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Trickster | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
+| ![]() | Adept Wraith | Achieve a *Merciless Victory* with **The** using only his Unique Perks: |
 
 ## Hidden
 
