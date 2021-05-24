@@ -104,13 +104,13 @@
 # Realms
 
 
-| Image  |            Realm            | Image |       Realm        | Image |        Realm        |
-|--------|-----------------------------|-------|--------------------|-------|---------------------|
-| ![MacMillan Estate](https://imgur.com/60dbNrJ.png)  | MacMillan Estate            | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) | Autohaven Wreckers | ![Coldwind Farm](https://imgur.com/3DUc7JS.png) | Coldwind Farm       |
-| ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png)  | Crotus Prenn Asylum         | ![Haddonfield](https://imgur.com/Qoy29Rq.png) | Haddonfield        | ![Backwater Swamp](https://imgur.com/ZU1GGIO.png) | Backwater Swamp     |
-| ![Léry's Memorial Institute](https://imgur.com/VESKfnP.png)  | Léry's Memorial Institute   | ![Red Forest](https://imgur.com/c0i2YHK.png) | Red Forest         | ![Springwood](https://imgur.com/7DV8bMH.png) | Springwood          |
-| ![Gideon Meat Plant](https://imgur.com/0UPujg3.png)  | Gideon Meat Plant           | ![Yamaoka Estate](https://imgur.com/ZKCiznN.png) | Yamaoka Estate     | ![Ormond](https://imgur.com/99hI1ez.png) | Ormond              |
-| ![Hawkins National Laboratory](https://imgur.com/AFRTaOg.png)  | Hawkins National Laboratory | ![Grave of Glenvale](https://imgur.com/1ApFZuw.png) | Grave of Glenvale  | ![Silent Hill](https://imgur.com/Xw49qls.png) | Silent Hill (Realm) |
+| Image  | Realm | Image | Realm | Image | Realm |
+|--------|-------|-------|-------|-------|-------|
+| ![MacMillan Estate](https://imgur.com/60dbNrJ.png) | [MacMillan Estate](https://deadbydaylight.fandom.com/wiki/MacMillan_Estate) | ![Autohaven Wreckers](https://imgur.com/BKeXfKH.png) | [Autohaven Wreckers](https://deadbydaylight.fandom.com/wiki/Autohaven_Wreckers) | ![Coldwind Farm](https://imgur.com/3DUc7JS.png) | [Coldwind Farm](https://deadbydaylight.fandom.com/wiki/Coldwind_Farm) |
+| ![Crotus Prenn Asylum](https://imgur.com/WYzZhqd.png) | [Crotus Prenn Asylum](https://deadbydaylight.fandom.com/wiki/Crotus_Prenn_Asylum) | ![Haddonfield](https://imgur.com/Qoy29Rq.png) | [Haddonfield](https://deadbydaylight.fandom.com/wiki/Haddonfield) | ![Backwater Swamp](https://imgur.com/ZU1GGIO.png) | [Backwater Swamp](https://deadbydaylight.fandom.com/wiki/Backwater_Swamp) |
+| ![Léry's Memorial Institute](https://imgur.com/VESKfnP.png)  | [Léry's Memorial Institute](https://deadbydaylight.fandom.com/wiki/L%C3%A9ry%27s_Memorial_Institute) | ![Red Forest](https://imgur.com/c0i2YHK.png) | [Red Forest](https://deadbydaylight.fandom.com/wiki/Red_Forest) | ![Springwood](https://imgur.com/7DV8bMH.png) | [Springwood](https://deadbydaylight.fandom.com/wiki/Springwood) |
+| ![Gideon Meat Plant](https://imgur.com/0UPujg3.png) | [Gideon Meat Plant](https://deadbydaylight.fandom.com/wiki/Gideon_Meat_Plant) | ![Yamaoka Estate](https://imgur.com/ZKCiznN.png) | [Yamaoka Estate](https://deadbydaylight.fandom.com/wiki/Yamaoka_Estate) | ![Ormond](https://imgur.com/99hI1ez.png) | [Ormond](https://deadbydaylight.fandom.com/wiki/Ormond) |
+| ![Hawkins National Laboratory](https://imgur.com/AFRTaOg.png) | [Hawkins National Laboratory](https://deadbydaylight.fandom.com/wiki/Hawkins_National_Laboratory) | ![Grave of Glenvale](https://imgur.com/1ApFZuw.png) | [Grave of Glenvale](https://deadbydaylight.fandom.com/wiki/Grave_of_Glenvale)  | ![Silent Hill](https://imgur.com/Xw49qls.png) | [Silent Hill](https://deadbydaylight.fandom.com/wiki/Silent_Hill_(Realm)) |
 
 [Back to Top](https://github.com/mackaroo/dbd-bot/wiki/DBD-Reference-Lists#table-of-contents)
 
