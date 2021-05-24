@@ -121,7 +121,7 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Name | Description |
 |-------|------|-------------|
-| ![Adept Ace](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:</br>• Open-Handed</br>• Up the Ante</br>• Ace in the Hole |
+| ![Adept Ace](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: </br>• Open-Handed </br>• Up the Ante </br>• Ace in the Hole |
 | ![]() | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
 | ![]() | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
 | ![]() | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
