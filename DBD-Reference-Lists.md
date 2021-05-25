@@ -136,9 +136,9 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | ![](https://imgur.com/Jj9EEKK.png) | Adept Jake | Escape with **Jake Park** using only his Unique Perks:<br/>• Iron Will<br/>• Calm Spirit<br/>• Saboteur ||
 | ![](https://imgur.com/ytInTEF.png) | Adept Jane | Escape with **Jane Romero** using only her Unique Perks:<br/>• Solidarity<br/>• Poised<br/>• Head On | :white_check_mark: |
 | ![](https://imgur.com/p0777Hl.png) | Adept Jeff | Escape with **Jeff Johansen** using only his Unique Perks:<br/>• Breakdown<br/>• Aftercare<br/>• Distortion ||
-| ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with **Kate Denson** using only her Unique Perks:<br/>• Dance With Me<br/>• Windows of Opportunity<br/>• Boil Over | :x: |
+| ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with **Kate Denson** using only her Unique Perks:<br/>• Dance With Me<br/>• Windows of Opportunity<br/>• Boil Over ||
 | ![](https://imgur.com/skiIAX5.png) | Adept Laurie | Escape with **Laurie Strode** using only her Unique Perks:<br/>• Sole Survivor<br/>• Object of Obsession<br/>• Decisive Strike ||
-| ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with **Meg Thomas** using only her Unique Perks:<br/>• Quick & Quiet<br/>• Sprint Burst<br/>• Adrenaline | :heavy_check_mark: |
+| ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with **Meg Thomas** using only her Unique Perks:<br/>• Quick & Quiet<br/>• Sprint Burst<br/>• Adrenaline | :white_check_mark: |
 | ![](https://imgur.com/4Fz7PHb.png) | Adept Min | Escape with **Feng Min** using only her Unique Perks:<br/>• Technician<br/>• Lithe<br/>• Alert ||
 | ![](https://imgur.com/6srLoHW.png) | Adept Nancy | Escape with **Nancy Wheeler** using only her Unique Perks:<br/>• Better Together<br/>• Fixated<br/>• Inner Strength ||
 | ![](https://imgur.com/hPGMqlv.png) | Adept Nea | Escape with **Nea Karlsson** using only her Unique Perks:<br/>• Balanced Landing<br/>• Urban Evasion<br/>• Streetwise ||
