@@ -209,60 +209,47 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description |
 |-------|-------------|-------------|
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
-| ![]() |||
+| ![](https://imgur.com/rs4pt4w.png) | Apt Survivor ||
+| ![](https://imgur.com/nh29cOE.png) | Bodyguard ||
+| ![](https://imgur.com/xVoAe3m.png) | Close Shave ||
+| ![](https://imgur.com/TcQWiUf.png) | Cutting Out ||
+| ![](https://imgur.com/KNQl6m3.png) | Deep Cleansing ||
+| ![](https://imgur.com/gQRKf2F.png) | Dismantle ||
+| ![](https://imgur.com/VFL5KnY.png) | Engineer ||
+| ![](https://imgur.com/c0OV6rB.png) | Escape Artist ||
+| ![](https://imgur.com/Pf3k0hE.png) | Escaping the Nightmare ||
+| ![](https://imgur.com/LubJcF8.png) | Every Last Drop ||
+| ![](https://imgur.com/3w17NQX.png) | Expert Survivor ||
+| ![](https://imgur.com/nmEiyFC.png) | Handyman ||
+| ![](https://imgur.com/ItHuDSm.png) | Healthy Obsession ||
+| ![](https://imgur.com/FFFWpeU.png) | I've Got Your Back ||
+| ![](https://imgur.com/Xtdnkc9.png) | Insult and Injury ||
+| ![](https://imgur.com/Hcl0xmR.png) | Item of Obsession ||
+| ![](https://imgur.com/rAY89uN.png) | Leapfrog ||
+| ![](https://imgur.com/WqKbpbt.png) | Left for Dead ||
+| ![](https://imgur.com/phfR20S.png) | Legendary Survivor ||
+| ![](https://imgur.com/ks07Lha.png) | Looter ||
+| ![](https://imgur.com/lU4n1c7.png) | Made It Out Alive! ||
+| ![](https://imgur.com/qyS20id.png) | Master Survivor ||
+| ![](https://imgur.com/RWKKqqN.png) | Medic ||
+| ![](https://imgur.com/EAFHbrh.png) | Milk 'n' Cookies ||
+| ![](https://imgur.com/kDwjAzF.png) | Near-Death Experience ||
+| ![](https://imgur.com/UT0IlO2.png) | Nerves of Steel ||
+| ![](https://imgur.com/kbZ20PR.png) | No One Left Behind ||
+| ![](https://imgur.com/JeOHAtt.png) | Not Today ||
+| ![](https://imgur.com/MWKUWb6.png) | Outrun Evil ||
+| ![](https://imgur.com/9t24let.png) | Perfect Escape ||
+| ![](https://imgur.com/934JVvY.png) | Power Moves ||
+| ![](https://imgur.com/j5pMafo.png) | Rescue Mission ||
+| ![](https://imgur.com/lGJGFI5.png) | Resurgence ||
+| ![](https://imgur.com/EzpmDUi.png) | Risk It All ||
+| ![](https://imgur.com/t4rMNHZ.png) | Selfless Survival ||
+| ![](https://imgur.com/HkYlG96.png) | Sorted ||
+| ![](https://imgur.com/atO86BK.png) | Survival Treasures ||
+| ![](https://imgur.com/0uNBR56.png) | Taking One for the Team ||
+| ![](https://imgur.com/JPw1Erg.png) | Vulture ||
+| ![](https://imgur.com/E8TI0VF.png) | Whiffing to Success ||
+| ![](https://imgur.com/9FQGAfE.png) | Wounded Healer ||
 
 ## Killer-Specific
 
