@@ -117,12 +117,14 @@
 # Achievements
 There are currently **167** obtainable **Achievements** featured on the Steam (PC) version of *Dead by Daylight*.
 
+* **Achievements** cannot be obtained by playing the *Kill Your Friends* Mode.
+
 ## Adept Survivor
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![Adept Ace](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks: <br/>• Open-Handed <br/>• Up the Ante <br/>• Ace in the Hole |
-| ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: Diversion, Deliverance & Autodidact |
+| Image | Achievement | Description | - |
+|-------|-------------|-------------|---|
+| ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:<br/>• Open-Handed<br/>• Up the Ante<br/>• Ace in the Hole | |
+| ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks: <br/>• Diversion <br/>• Deliverance <br/>• Autodidact | |
 | ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks: Flip-Flop, Buckle Up & Mettle of Man |
 | ![](https://imgur.com/sNLSFFK.png) | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks: Left Behind, Borrowed Time & Unbreakable |
 | ![](https://imgur.com/2fFSqHh.png) | Adept Cheryl | Escape with **** using only her Unique Perks: |
