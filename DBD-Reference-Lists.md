@@ -121,8 +121,8 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Adept Survivor
 
-| Image | Achievement | Achievement Description | Obtained |
-|-------|:-----------:|-------------------------|:--------:|
+| Image | Achievement | Description | Obtained |
+|-------|:-----------:|-------------|:--------:|
 | ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:<br/>• Open-Handed<br/>• Up the Ante<br/>• Ace in the Hole ||
 | ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks:<br/>• Diversion<br/>• Deliverance<br/>• Autodidact ||
 | ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks:<br/>• Flip-Flop<br/>• Buckle Up<br/>• Mettle of Man ||
@@ -179,14 +179,14 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Hidden
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape ||
-| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape ||
-| ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth ||
-| ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face ||
-| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands ||
-| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? ||
+| Image | Achievement | Description | Obtained |
+|-------|:-----------:|-------------|:--------:|
+| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape | Crawl your way out of the **Exit Gates** or into the **Hatch**. ||
+| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape | With any Survivor, arrange for **all** Survivors to escape through the **Hatch** in a single Trial.<br/>Requires the ||
+| ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth |||
+| ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face |||
+| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands |||
+| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? |||
 
 ## Map-Specific
 
