@@ -122,7 +122,7 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 ## Adept Survivor
 
 | Image | Achievement | Description | Obtained |
-|-------|-------------|-------------|:--------:|
+|-------|:-----------:|-------------|:--------:|
 | ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:<br/>• Open-Handed<br/>• Up the Ante<br/>• Ace in the Hole ||
 | ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks:<br/>• Diversion<br/>• Deliverance<br/>• Autodidact ||
 | ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks:<br/>• Flip-Flop<br/>• Buckle Up<br/>• Mettle of Man ||
@@ -151,8 +151,8 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Adept Killer
 
-| Image | Achievement | Description | - |
-|-------|-------------|-------------|---|
+| Image | Achievement | Description | Obtained |
+|-------|-------------|-------------|:--------:|
 | ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with **The Blight** using only his Unique Perks:<br/>• Dragon's Grip<br/>• Hex: Blood Favour<br/>• Hex: Undying ||
 | ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with **The Cannibal** using only his Unique Perks:<br/>• Knock Out<br/>• Barbecue & Chilli<br/>• Franklin's Demise ||
 | ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with **The Clown** using only his Unique Perks:<br/>• Bamboozle<br/>• Coulrophobia<br/>• Pop Goes the Weasel ||
