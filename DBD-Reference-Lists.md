@@ -121,8 +121,8 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Adept Survivor
 
-| Image | Achievement | Description | Obtained |
-|-------|:-----------:|-------------|:--------:|
+| Image | Achievement | Achievement Description | Obtained |
+|-------|:-----------:|-------------------------|:--------:|
 | ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:<br/>• Open-Handed<br/>• Up the Ante<br/>• Ace in the Hole ||
 | ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks:<br/>• Diversion<br/>• Deliverance<br/>• Autodidact ||
 | ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks:<br/>• Flip-Flop<br/>• Buckle Up<br/>• Mettle of Man ||
