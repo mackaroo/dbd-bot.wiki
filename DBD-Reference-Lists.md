@@ -181,148 +181,148 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description | Obtained |
 |-------|:-----------:|-------------|:--------:|
-| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape | Crawl your way out of the **Exit Gates** or into the **Hatch**. ||
-| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape | With any Survivor, arrange for **all** Survivors to escape through the **Hatch** in a single Trial.<br/>Requires the ||
-| ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth |||
-| ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face |||
-| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands |||
-| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? |||
+| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape | **Crawl** your way out of the **Exit Gates** or into the **Hatch**. ||
+| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape | **Escape** from a Trial through the **Hatch**. ||
+| ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth | **Kill 25** Survivors.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
+| ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face | **Kill all** Survivors in a single Trial.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
+| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands | **Kill** your first Survivor.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
+| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? | With any Survivor, arrange for **all** Survivors to escape through the **Hatch** in a single Trial.<br/>Requires the use of either the *Skeleton Key* or the *Dull Key* and the repair of all 5 Generators to make the Hatch visible and interactable. ||
 
 ## Map-Specific
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![](https://imgur.com/HQiQGRs.png) | All Aboard ||
-| ![](https://imgur.com/Rej2qJi.png) | Ancestor's Rite ||
-| ![](https://imgur.com/Kmt9eXD.png) | Campbell's Chapel Legacy ||
-| ![](https://imgur.com/cY2RFqk.png) | Cherish Your Life ||
-| ![](https://imgur.com/fN4mGbE.png) | Classy Act ||
-| ![](https://imgur.com/vw7imdX.png) | Cottage Owner ||
-| ![](https://imgur.com/14dW5WR.png) | Grim Pilgrimage ||
-| ![](https://imgur.com/Pu2LYxT.png) | Haemophobia ||
-| ![](https://imgur.com/DbbvjWa.png) | House of Pain ||
-| ![](https://imgur.com/r8dQ0X2.png) | Old West Oasis ||
-| ![](https://imgur.com/WvBR7ub.png) | Shock Therapy ||
-| ![](https://imgur.com/kJiLd7Q.png) | Shrine Apparatus ||
-| ![](https://imgur.com/EFor8pP.png) | So Alone ||
-| ![](https://imgur.com/2Kx95N9.png) | Unforgettable Getaway ||
+| Image | Achievement | Description | Obtained |
+|-------|-------------|-------------|:--------:|
+| ![](https://imgur.com/HQiQGRs.png) | All Aboard | Sound the Foghorn by repairing the Generator on the Paddle Steamer's upper deck on [*The Pale Rose*](https://deadbydaylight.fandom.com/wiki/The_Pale_Rose). ||
+| ![](https://imgur.com/Rej2qJi.png) | Ancestor's Rite | Repair the Generator inside the [*Family Residence*](https://deadbydaylight.fandom.com/wiki/Family_Residence) and live to tell the tale. ||
+| ![](https://imgur.com/Kmt9eXD.png) | Campbell's Chapel Legacy | Repair the Generator inside the Chapel on [*Father Campbell's Chapel*](https://deadbydaylight.fandom.com/wiki/Father_Campbell%27s_Chapel) and live to tell the tale. ||
+| ![](https://imgur.com/cY2RFqk.png) | Cherish Your Life | Repair the Generator inside the Bathroom on [*The Game*](https://deadbydaylight.fandom.com/wiki/The_Game) and live to tell the tale. ||
+| ![](https://imgur.com/fN4mGbE.png) | Classy Act | Repair the Generator inside the Music Room or Chemistry Laboratory on [*Midwich Elementary School*]() and live to tell the tale. ||
+| ![](https://imgur.com/vw7imdX.png) | Cottage Owner |||
+| ![](https://imgur.com/14dW5WR.png) | Grim Pilgrimage |||
+| ![](https://imgur.com/Pu2LYxT.png) | Haemophobia |||
+| ![](https://imgur.com/DbbvjWa.png) | House of Pain |||
+| ![](https://imgur.com/r8dQ0X2.png) | Old West Oasis |||
+| ![](https://imgur.com/WvBR7ub.png) | Shock Therapy |||
+| ![](https://imgur.com/kJiLd7Q.png) | Shrine Apparatus |||
+| ![](https://imgur.com/EFor8pP.png) | So Alone |||
+| ![](https://imgur.com/2Kx95N9.png) | Unforgettable Getaway |||
 
 ## Survivor-Specific 
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![](https://imgur.com/rs4pt4w.png) | Apt Survivor ||
-| ![](https://imgur.com/nh29cOE.png) | Bodyguard ||
-| ![](https://imgur.com/xVoAe3m.png) | Close Shave ||
-| ![](https://imgur.com/TcQWiUf.png) | Cutting Out ||
-| ![](https://imgur.com/KNQl6m3.png) | Deep Cleansing ||
-| ![](https://imgur.com/gQRKf2F.png) | Dismantle ||
-| ![](https://imgur.com/VFL5KnY.png) | Engineer ||
-| ![](https://imgur.com/c0OV6rB.png) | Escape Artist ||
-| ![](https://imgur.com/Pf3k0hE.png) | Escaping the Nightmare ||
-| ![](https://imgur.com/LubJcF8.png) | Every Last Drop ||
-| ![](https://imgur.com/3w17NQX.png) | Expert Survivor ||
-| ![](https://imgur.com/nmEiyFC.png) | Handyman ||
-| ![](https://imgur.com/ItHuDSm.png) | Healthy Obsession ||
-| ![](https://imgur.com/FFFWpeU.png) | I've Got Your Back ||
-| ![](https://imgur.com/Xtdnkc9.png) | Insult and Injury ||
-| ![](https://imgur.com/Hcl0xmR.png) | Item of Obsession ||
-| ![](https://imgur.com/rAY89uN.png) | Leapfrog ||
-| ![](https://imgur.com/WqKbpbt.png) | Left for Dead ||
-| ![](https://imgur.com/phfR20S.png) | Legendary Survivor ||
-| ![](https://imgur.com/ks07Lha.png) | Looter ||
-| ![](https://imgur.com/lU4n1c7.png) | Made It Out Alive! ||
-| ![](https://imgur.com/qyS20id.png) | Master Survivor ||
-| ![](https://imgur.com/RWKKqqN.png) | Medic ||
-| ![](https://imgur.com/EAFHbrh.png) | Milk 'n' Cookies ||
-| ![](https://imgur.com/kDwjAzF.png) | Near-Death Experience ||
-| ![](https://imgur.com/UT0IlO2.png) | Nerves of Steel ||
-| ![](https://imgur.com/kbZ20PR.png) | No One Left Behind ||
-| ![](https://imgur.com/JeOHAtt.png) | Not Today ||
-| ![](https://imgur.com/MWKUWb6.png) | Outrun Evil ||
-| ![](https://imgur.com/9t24let.png) | Perfect Escape ||
-| ![](https://imgur.com/934JVvY.png) | Power Moves ||
-| ![](https://imgur.com/j5pMafo.png) | Rescue Mission ||
-| ![](https://imgur.com/lGJGFI5.png) | Resurgence ||
-| ![](https://imgur.com/EzpmDUi.png) | Risk It All ||
-| ![](https://imgur.com/t4rMNHZ.png) | Selfless Survival ||
-| ![](https://imgur.com/HkYlG96.png) | Sorted ||
-| ![](https://imgur.com/atO86BK.png) | Survival Treasures ||
-| ![](https://imgur.com/0uNBR56.png) | Taking One for the Team ||
-| ![](https://imgur.com/JPw1Erg.png) | Vulture ||
-| ![](https://imgur.com/E8TI0VF.png) | Whiffing to Success ||
-| ![](https://imgur.com/9FQGAfE.png) | Wounded Healer ||
+| Image | Achievement | Description | Obtained |
+|-------|-------------|-------------|:--------:|
+| ![](https://imgur.com/rs4pt4w.png) | Apt Survivor |||
+| ![](https://imgur.com/nh29cOE.png) | Bodyguard |||
+| ![](https://imgur.com/xVoAe3m.png) | Close Shave |||
+| ![](https://imgur.com/TcQWiUf.png) | Cutting Out |||
+| ![](https://imgur.com/KNQl6m3.png) | Deep Cleansing |||
+| ![](https://imgur.com/gQRKf2F.png) | Dismantle |||
+| ![](https://imgur.com/VFL5KnY.png) | Engineer |||
+| ![](https://imgur.com/c0OV6rB.png) | Escape Artist |||
+| ![](https://imgur.com/Pf3k0hE.png) | Escaping the Nightmare |||
+| ![](https://imgur.com/LubJcF8.png) | Every Last Drop |||
+| ![](https://imgur.com/3w17NQX.png) | Expert Survivor |||
+| ![](https://imgur.com/nmEiyFC.png) | Handyman |||
+| ![](https://imgur.com/ItHuDSm.png) | Healthy Obsession |||
+| ![](https://imgur.com/FFFWpeU.png) | I've Got Your Back |||
+| ![](https://imgur.com/Xtdnkc9.png) | Insult and Injury |||
+| ![](https://imgur.com/Hcl0xmR.png) | Item of Obsession |||
+| ![](https://imgur.com/rAY89uN.png) | Leapfrog |||
+| ![](https://imgur.com/WqKbpbt.png) | Left for Dead |||
+| ![](https://imgur.com/phfR20S.png) | Legendary Survivor |||
+| ![](https://imgur.com/ks07Lha.png) | Looter |||
+| ![](https://imgur.com/lU4n1c7.png) | Made It Out Alive! |||
+| ![](https://imgur.com/qyS20id.png) | Master Survivor |||
+| ![](https://imgur.com/RWKKqqN.png) | Medic |||
+| ![](https://imgur.com/EAFHbrh.png) | Milk 'n' Cookies |||
+| ![](https://imgur.com/kDwjAzF.png) | Near-Death Experience |||
+| ![](https://imgur.com/UT0IlO2.png) | Nerves of Steel |||
+| ![](https://imgur.com/kbZ20PR.png) | No One Left Behind |||
+| ![](https://imgur.com/JeOHAtt.png) | Not Today |||
+| ![](https://imgur.com/MWKUWb6.png) | Outrun Evil |||
+| ![](https://imgur.com/9t24let.png) | Perfect Escape |||
+| ![](https://imgur.com/934JVvY.png) | Power Moves |||
+| ![](https://imgur.com/j5pMafo.png) | Rescue Mission |||
+| ![](https://imgur.com/lGJGFI5.png) | Resurgence |||
+| ![](https://imgur.com/EzpmDUi.png) | Risk It All |||
+| ![](https://imgur.com/t4rMNHZ.png) | Selfless Survival |||
+| ![](https://imgur.com/HkYlG96.png) | Sorted |||
+| ![](https://imgur.com/atO86BK.png) | Survival Treasures |||
+| ![](https://imgur.com/0uNBR56.png) | Taking One for the Team |||
+| ![](https://imgur.com/JPw1Erg.png) | Vulture |||
+| ![](https://imgur.com/E8TI0VF.png) | Whiffing to Success |||
+| ![](https://imgur.com/9FQGAfE.png) | Wounded Healer |||
 
 ## Killer-Specific
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![](https://imgur.com/NHEhaxf.png) | A Bite for The Entity ||
-| ![](https://imgur.com/2IDNIR5.png) | A Feast for The Entity ||
-| ![](https://imgur.com/KInKmSv.png) | Apt Killer ||
-| ![](https://imgur.com/p5TCncs.png) | Bloodbath ||
-| ![](https://imgur.com/gsfWEZ9.png) | Bound and Downed ||
-| ![](https://imgur.com/NjWWiik.png) | Broken Bodies ||
-| ![](https://imgur.com/0JvhaR8.png) | Butcherin' ||
-| ![](https://imgur.com/df4CM8d.png) | Cleansed in Agony ||
-| ![](https://imgur.com/IzloueT.png) | Conniption ||
-| ![](https://imgur.com/ByupQw2.png) | Cripple Them All ||
-| ![](https://imgur.com/V68ZQ3Z.png) | Death of Ignorance ||
-| ![](https://imgur.com/9J8etAq.png) | Denied! ||
-| ![](https://imgur.com/kFBT5CO.png) | Deranged Pursuit ||
-| ![](https://imgur.com/hEp2R3c.png) | Devoted Gatekeeping ||
-| ![](https://imgur.com/h10ACFN.png) | Dream Master ||
-| ![](https://imgur.com/FqSE9r5.png) | End of Days ||
-| ![](https://imgur.com/JWSuqTb.png) | Even Punishment ||
-| ![](https://imgur.com/ZjLV9Z2.png) | Evil Incarnate ||
-| ![](https://imgur.com/0M5a8pb.png) | Expert Killer ||
-| ![](https://imgur.com/hHi4dPq.png) | From the Void She Kills ||
-| ![](https://imgur.com/yeY3JmB.png) | Game Over ||
-| ![](https://imgur.com/aPS8Gqm.png) | Heavy Burden ||
-| ![](https://imgur.com/ilOSZ8g.png) | Holiday Get-Together ||
-| ![](https://imgur.com/C194QTK.png) | I See You ||
-| ![](https://imgur.com/ova4U3d.png) | I Want to Play a Game ||
-| ![](https://imgur.com/DyiSFm5.png) | In the Void She Walks ||
-| ![](https://imgur.com/JeqLnYp.png) | Jump Scares ||
-| ![](https://imgur.com/PTnWScH.png) | Legendary Killer ||
-| ![](https://imgur.com/KtYB7VD.png) | Mad House ||
-| ![](https://imgur.com/j5UthCU.png) | Master Killer ||
-| ![](https://imgur.com/BAjhEf3.png) | Multi-Tasker ||
-| ![](https://imgur.com/jsY367y.png) | One Thousand Cuts ||
-| ![](https://imgur.com/hBAgWWh.png) | Outrage ||
-| ![](https://imgur.com/5Ow93gz.png) | Party Crasher ||
-| ![](https://imgur.com/3MDBmBV.png) | Perfect Killing ||
-| ![](https://imgur.com/j4yfx9u.png) | Quick Draw ||
-| ![](https://imgur.com/tUDjXsO.png) | Savage Take-Down ||
-| ![](https://imgur.com/XHeQvzI.png) | Serial Killer ||
-| ![](https://imgur.com/9Y4HWwd.png) | Shocking Treatment ||
-| ![](https://imgur.com/nG9wPPG.png) | Silent Approach ||
-| ![](https://imgur.com/1LKGcoN.png) | Skilled Huntress ||
-| ![](https://imgur.com/H8ovAYw.png) | Smoked ||
-| ![](https://imgur.com/wH8vz4a.png) | Speed Kills ||
-| ![](https://imgur.com/JGHoKl5.png) | Swirling Death ||
-| ![](https://imgur.com/Dficc2J.png) | Tag Team ||
-| ![](https://imgur.com/NzRjAkQ.png) | Terminal Illness ||
-| ![](https://imgur.com/asTDL3R.png) | Texas BBQ ||
-| ![](https://imgur.com/RdpShE1.png) | The Grand Sacrifice ||
-| ![](https://imgur.com/PJzsJXv.png) | The Grind ||
-| ![](https://imgur.com/9FG8aN9.png) | The Man Behind the Bush ||
-| ![](https://imgur.com/ogTTVdc.png) | Totally Vulnerable ||
-| ![](https://imgur.com/lggzPDL.png) | Triggered ||
+| Image | Achievement | Description | Obtained |
+|-------|-------------|-------------|:--------:|
+| ![](https://imgur.com/NHEhaxf.png) | A Bite for The Entity |||
+| ![](https://imgur.com/2IDNIR5.png) | A Feast for The Entity |||
+| ![](https://imgur.com/KInKmSv.png) | Apt Killer |||
+| ![](https://imgur.com/p5TCncs.png) | Bloodbath |||
+| ![](https://imgur.com/gsfWEZ9.png) | Bound and Downed |||
+| ![](https://imgur.com/NjWWiik.png) | Broken Bodies |||
+| ![](https://imgur.com/0JvhaR8.png) | Butcherin' |||
+| ![](https://imgur.com/df4CM8d.png) | Cleansed in Agony |||
+| ![](https://imgur.com/IzloueT.png) | Conniption |||
+| ![](https://imgur.com/ByupQw2.png) | Cripple Them All |||
+| ![](https://imgur.com/V68ZQ3Z.png) | Death of Ignorance |||
+| ![](https://imgur.com/9J8etAq.png) | Denied! |||
+| ![](https://imgur.com/kFBT5CO.png) | Deranged Pursuit |||
+| ![](https://imgur.com/hEp2R3c.png) | Devoted Gatekeeping |||
+| ![](https://imgur.com/h10ACFN.png) | Dream Master |||
+| ![](https://imgur.com/FqSE9r5.png) | End of Days |||
+| ![](https://imgur.com/JWSuqTb.png) | Even Punishment |||
+| ![](https://imgur.com/ZjLV9Z2.png) | Evil Incarnate |||
+| ![](https://imgur.com/0M5a8pb.png) | Expert Killer |||
+| ![](https://imgur.com/hHi4dPq.png) | From the Void She Kills |||
+| ![](https://imgur.com/yeY3JmB.png) | Game Over |||
+| ![](https://imgur.com/aPS8Gqm.png) | Heavy Burden |||
+| ![](https://imgur.com/ilOSZ8g.png) | Holiday Get-Together |||
+| ![](https://imgur.com/C194QTK.png) | I See You |||
+| ![](https://imgur.com/ova4U3d.png) | I Want to Play a Game |||
+| ![](https://imgur.com/DyiSFm5.png) | In the Void She Walks |||
+| ![](https://imgur.com/JeqLnYp.png) | Jump Scares |||
+| ![](https://imgur.com/PTnWScH.png) | Legendary Killer |||
+| ![](https://imgur.com/KtYB7VD.png) | Mad House |||
+| ![](https://imgur.com/j5UthCU.png) | Master Killer |||
+| ![](https://imgur.com/BAjhEf3.png) | Multi-Tasker |||
+| ![](https://imgur.com/jsY367y.png) | One Thousand Cuts |||
+| ![](https://imgur.com/hBAgWWh.png) | Outrage |||
+| ![](https://imgur.com/5Ow93gz.png) | Party Crasher |||
+| ![](https://imgur.com/3MDBmBV.png) | Perfect Killing |||
+| ![](https://imgur.com/j4yfx9u.png) | Quick Draw |||
+| ![](https://imgur.com/tUDjXsO.png) | Savage Take-Down |||
+| ![](https://imgur.com/XHeQvzI.png) | Serial Killer |||
+| ![](https://imgur.com/9Y4HWwd.png) | Shocking Treatment |||
+| ![](https://imgur.com/nG9wPPG.png) | Silent Approach |||
+| ![](https://imgur.com/1LKGcoN.png) | Skilled Huntress |||
+| ![](https://imgur.com/H8ovAYw.png) | Smoked |||
+| ![](https://imgur.com/wH8vz4a.png) | Speed Kills |||
+| ![](https://imgur.com/JGHoKl5.png) | Swirling Death |||
+| ![](https://imgur.com/Dficc2J.png) | Tag Team |||
+| ![](https://imgur.com/NzRjAkQ.png) | Terminal Illness |||
+| ![](https://imgur.com/asTDL3R.png) | Texas BBQ |||
+| ![](https://imgur.com/RdpShE1.png) | The Grand Sacrifice |||
+| ![](https://imgur.com/PJzsJXv.png) | The Grind |||
+| ![](https://imgur.com/9FG8aN9.png) | The Man Behind the Bush |||
+| ![](https://imgur.com/ogTTVdc.png) | Totally Vulnerable |||
+| ![](https://imgur.com/lggzPDL.png) | Triggered |||
 
 ## Progression
 
-| Image | Achievement | Description |
-|-------|-------------|-------------|
-| ![](https://imgur.com/Okw6D6x.png) | Bloody Millionaire ||
-| ![](https://imgur.com/XoD4Ba4.png) | Getting the Hang of It ||
-| ![](https://imgur.com/7idhp3p.png) | Gifts for The Fog ||
-| ![](https://imgur.com/1yXi961.png) | Happy Holidays ||
-| ![](https://imgur.com/3l7alfb.png) | I ||
-| ![](https://imgur.com/0HDjaCg.png) | II ||
-| ![](https://imgur.com/nLeMOep.png) | III ||
-| ![](https://imgur.com/MSGc45u.png) | III-50 ||
-| ![](https://imgur.com/FdIdW7Y.png) | It Wakes ||
-| ![](https://imgur.com/LxAiJfA.png) | Not Half Bad ||
-| ![](https://imgur.com/LW2UK9L.png) | Skillful ||
-| ![](https://imgur.com/LAX7FSN.png) | Zealous ||
+| Image | Achievement | Description | Obtained |
+|-------|-------------|-------------|:--------:|
+| ![](https://imgur.com/Okw6D6x.png) | Bloody Millionaire |||
+| ![](https://imgur.com/XoD4Ba4.png) | Getting the Hang of It |||
+| ![](https://imgur.com/7idhp3p.png) | Gifts for The Fog |||
+| ![](https://imgur.com/1yXi961.png) | Happy Holidays |||
+| ![](https://imgur.com/3l7alfb.png) | I |||
+| ![](https://imgur.com/0HDjaCg.png) | II |||
+| ![](https://imgur.com/nLeMOep.png) | III |||
+| ![](https://imgur.com/MSGc45u.png) | III-50 |||
+| ![](https://imgur.com/FdIdW7Y.png) | It Wakes |||
+| ![](https://imgur.com/LxAiJfA.png) | Not Half Bad |||
+| ![](https://imgur.com/LW2UK9L.png) | Skillful |||
+| ![](https://imgur.com/LAX7FSN.png) | Zealous |||
