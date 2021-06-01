@@ -136,8 +136,10 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | ![](https://imgur.com/Jj9EEKK.png) | Adept Jake | Escape with **Jake Park** using only his Unique Perks:<br/>• Iron Will<br/>• Calm Spirit<br/>• Saboteur ||
 | ![](https://imgur.com/ytInTEF.png) | Adept Jane | Escape with **Jane Romero** using only her Unique Perks:<br/>• Solidarity<br/>• Poised<br/>• Head On | :heavy_check_mark: |
 | ![](https://imgur.com/p0777Hl.png) | Adept Jeff | Escape with **Jeff Johansen** using only his Unique Perks:<br/>• Breakdown<br/>• Aftercare<br/>• Distortion ||
+| ![]() | Adept Jill | Escape with **Jill Valentine** using only her Unique Perks:<br/>• Counterforce<br/>• Resurgence<br/>• Blast Mine ||
 | ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with **Kate Denson** using only her Unique Perks:<br/>• Dance With Me<br/>• Windows of Opportunity<br/>• Boil Over ||
 | ![](https://imgur.com/skiIAX5.png) | Adept Laurie | Escape with **Laurie Strode** using only her Unique Perks:<br/>• Sole Survivor<br/>• Object of Obsession<br/>• Decisive Strike ||
+| ![]() | Adept Leon | Escape with **Leon Scott Kennedy** using only his Unique Perks:<br/>• Bite the Bullet<br/>• Flashbang<br/>• Rookie Spirit ||
 | ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with **Meg Thomas** using only her Unique Perks:<br/>• Quick & Quiet<br/>• Sprint Burst<br/>• Adrenaline | :heavy_check_mark: |
 | ![](https://imgur.com/4Fz7PHb.png) | Adept Min | Escape with **Feng Min** using only her Unique Perks:<br/>• Technician<br/>• Lithe<br/>• Alert ||
 | ![](https://imgur.com/6srLoHW.png) | Adept Nancy | Escape with **Nancy Wheeler** using only her Unique Perks:<br/>• Better Together<br/>• Fixated<br/>• Inner Strength ||
@@ -165,6 +167,7 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 | ![](https://imgur.com/JtzJ0ok.png) | Adept Hillbilly | Achieve a *Merciless Victory* with **The Hillbilly** using only his Unique Perks:<br/>• Enduring<br/>• Lightborn<br/>• Tinkerer ||
 | ![](https://imgur.com/hUju1A2.png) | Adept Huntress | Achieve a *Merciless Victory* with **The Huntress** using only her Unique Perks:<br/>• Beast of Prey<br/>• Territorial Imperative<br/>• Hex: Huntress Lullaby ||
 | ![](https://imgur.com/YPhK5Fo.png) | Adept Legion | Achieve a *Merciless Victory* with **The Legion** using only his Unique Perks:<br/>• Discordance<br/>• Mad Grit<br/>• Iron Maiden ||
+| ![]() | Adept Nemesis | Achieve a *Merciless Victory* with **The Nemesis** using only his Unique Perks:<br/>• Lethal Pursuer<br/>• Hysteria<br/>• Eruption ||
 | ![](https://imgur.com/MYwcQXw.png) | Adept Nightmare | Achieve a *Merciless Victory* with **The Nightmare** using only his Unique Perks:<br/>• Fire Up<br/>• Remember Me<br/>• Blood Warden ||
 | ![](https://imgur.com/yZoLHs1.png) | Adept Nurse | Achieve a *Merciless Victory* with **The Nurse** using only her Unique Perks:<br/>• Stridor<br/>• Thanatophobia<br/>• A Nurse's Calling ||
 | ![](https://imgur.com/PR1no31.png) | Adept Oni | Achieve a *Merciless Victory* with **The Oni** using only his Unique Perks:<br/>• Zanshin Tactics<br/>• Blood Echo<br/>• Nemesis ||
@@ -181,134 +184,134 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description | Obtained |
 |-------|:-----------:|-------------|:--------:|
-| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape | **Crawl** your way out of the **Exit Gates** or into the **Hatch**. ||
-| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape | **Escape** from a Trial through the **Hatch**. ||
+| ![](https://imgur.com/L2PK3kG.png) | Agonising Escape | **Crawl** your way out of the **Exit Gates** or into the **Hatch**. | :heavy_check_mark: |
+| ![](https://imgur.com/AJYKTLM.png) | Backdoor Escape | **Escape** from a Trial through the **Hatch**. | :heavy_check_mark: |
 | ![](https://imgur.com/ycPuhSm.png) | Blood in Your Mouth | **Kill 25** Survivors.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
 | ![](https://imgur.com/eyNz4v0.png) | Blood on Your Face | **Kill all** Survivors in a single Trial.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
-| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands | **Kill** your first Survivor.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* ||
-| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? | With any Survivor, arrange for **all** Survivors to escape through the **Hatch** in a single Trial.<br/>Requires the use of either the *Skeleton Key* or the *Dull Key* and the repair of all 5 Generators to make the Hatch visible and interactable. ||
+| ![](https://imgur.com/cFpOnR7.png) | Blood on Your Hands | **Kill** your first Survivor.<br/>Killing a Survivor is done by using one of the following:<br/>• Memento Mori<br/>• Hex: Devour Hope on 5 Tokens<br/>• Rancor, only applies to the Obsession<br/>• *Judith's Tombstone* or *Tombstone Piece* on The Shape<br/>• *Reverse Bear Trap* from The Pig going off<br/>• The Executioner's *Final Judgement* | :heavy_check_mark: |
+| ![](https://imgur.com/wr6Q0Bp.png) | Where Did They Go?!? | With any Survivor, arrange for **all** Survivors to escape through the **Hatch** in a single Trial.<br/>Requires the use of either the *Skeleton Key* or the *Dull Key* and the repair of all 5 Generators to make the Hatch visible and interactable. | :heavy_check_mark: |
 
 ## Map-Specific
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/HQiQGRs.png) | All Aboard | Sound the Foghorn by repairing the Generator on the Paddle Steamer's upper deck on [*The Pale Rose*](https://deadbydaylight.fandom.com/wiki/The_Pale_Rose). ||
-| ![](https://imgur.com/Rej2qJi.png) | Ancestor's Rite | Repair the Generator inside the [*Family Residence*](https://deadbydaylight.fandom.com/wiki/Family_Residence) and live to tell the tale. ||
-| ![](https://imgur.com/Kmt9eXD.png) | Campbell's Chapel Legacy | Repair the Generator inside the Chapel on [*Father Campbell's Chapel*](https://deadbydaylight.fandom.com/wiki/Father_Campbell%27s_Chapel) and live to tell the tale. ||
-| ![](https://imgur.com/cY2RFqk.png) | Cherish Your Life | Repair the Generator inside the Bathroom on [*The Game*](https://deadbydaylight.fandom.com/wiki/The_Game) and live to tell the tale. ||
-| ![](https://imgur.com/fN4mGbE.png) | Classy Act | Repair the Generator inside the Music Room or Chemistry Laboratory on [*Midwich Elementary School*]() and live to tell the tale. ||
-| ![](https://imgur.com/vw7imdX.png) | Cottage Owner |||
-| ![](https://imgur.com/14dW5WR.png) | Grim Pilgrimage |||
-| ![](https://imgur.com/Pu2LYxT.png) | Haemophobia |||
-| ![](https://imgur.com/DbbvjWa.png) | House of Pain |||
-| ![](https://imgur.com/r8dQ0X2.png) | Old West Oasis |||
-| ![](https://imgur.com/WvBR7ub.png) | Shock Therapy |||
-| ![](https://imgur.com/kJiLd7Q.png) | Shrine Apparatus |||
-| ![](https://imgur.com/EFor8pP.png) | So Alone |||
-| ![](https://imgur.com/2Kx95N9.png) | Unforgettable Getaway |||
+| ![](https://imgur.com/HQiQGRs.png) | All Aboard | Sound the Foghorn by repairing the Generator on the Paddle Steamer's upper deck on [*The Pale Rose*](https://deadbydaylight.fandom.com/wiki/The_Pale_Rose). | :heavy_check_mark: |
+| ![](https://imgur.com/Rej2qJi.png) | Ancestor's Rite | Repair the Generator inside the [*Family Residence*](https://deadbydaylight.fandom.com/wiki/Family_Residence) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/Kmt9eXD.png) | Campbell's Chapel Legacy | Repair the Generator inside the Chapel on [*Father Campbell's Chapel*](https://deadbydaylight.fandom.com/wiki/Father_Campbell%27s_Chapel) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/cY2RFqk.png) | Cherish Your Life | Repair the Generator inside the Bathroom on [*The Game*](https://deadbydaylight.fandom.com/wiki/The_Game) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/fN4mGbE.png) | Classy Act | Repair the Generator inside the Music Room or Chemistry Laboratory on [*Midwich Elementary School*](https://deadbydaylight.fandom.com/wiki/Midwich_Elementary_School) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/vw7imdX.png) | Cottage Owner | Repair the Generator inside the Cottage on [*Mother's Dwelling*](https://deadbydaylight.fandom.com/wiki/Mother%27s_Dwelling) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/14dW5WR.png) | Grim Pilgrimage | Repair the Generator in the Shrine on [*Sanctum of Wrath*](https://deadbydaylight.fandom.com/wiki/Sanctum_of_Wrath) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/Pu2LYxT.png) | Haemophobia | Escape from [*Disturbed Ward*](https://deadbydaylight.fandom.com/wiki/Disturbed_Ward) without losing a single drop of blood. | :heavy_check_mark: |
+| ![](https://imgur.com/DbbvjWa.png) | House of Pain | Repair the Generator inside Myers' House on [*Lampkin Lane*](https://deadbydaylight.fandom.com/wiki/Lampkin_Lane) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/r8dQ0X2.png) | Old West Oasis | Repair the Generator in the Saloon on [*Dead Dawg Saloon*](https://deadbydaylight.fandom.com/wiki/Dead_Dawg_Saloon) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/WvBR7ub.png) | Shock Therapy | Repair the Generator inside the Asylum on [*Disturbed Ward*](https://deadbydaylight.fandom.com/wiki/Disturbed_Ward) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/kJiLd7Q.png) | Shrine Apparatus | Repair the Generator inside the Temple on [*The Temple of Purgation*](https://deadbydaylight.fandom.com/wiki/The_Temple_of_Purgation) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/EFor8pP.png) | So Alone | Repair the Generator in the Isolation Room in [*The Underground Complex*](https://deadbydaylight.fandom.com/wiki/The_Underground_Complex) and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/2Kx95N9.png) | Unforgettable Getaway | Repair the Generator inside the Ghalet on [*Mount Ormond Resort*](https://deadbydaylight.fandom.com/wiki/Mount_Ormond_Resort) and live to tell the tale. | :heavy_check_mark: |
 
 ## Survivor-Specific 
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/rs4pt4w.png) | Apt Survivor |||
-| ![](https://imgur.com/nh29cOE.png) | Bodyguard |||
-| ![](https://imgur.com/xVoAe3m.png) | Close Shave |||
-| ![](https://imgur.com/TcQWiUf.png) | Cutting Out |||
-| ![](https://imgur.com/KNQl6m3.png) | Deep Cleansing |||
-| ![](https://imgur.com/gQRKf2F.png) | Dismantle |||
-| ![](https://imgur.com/VFL5KnY.png) | Engineer |||
-| ![](https://imgur.com/c0OV6rB.png) | Escape Artist |||
-| ![](https://imgur.com/Pf3k0hE.png) | Escaping the Nightmare |||
-| ![](https://imgur.com/LubJcF8.png) | Every Last Drop |||
-| ![](https://imgur.com/3w17NQX.png) | Expert Survivor |||
-| ![](https://imgur.com/nmEiyFC.png) | Handyman |||
-| ![](https://imgur.com/ItHuDSm.png) | Healthy Obsession |||
-| ![](https://imgur.com/FFFWpeU.png) | I've Got Your Back |||
-| ![](https://imgur.com/Xtdnkc9.png) | Insult and Injury |||
-| ![](https://imgur.com/Hcl0xmR.png) | Item of Obsession |||
-| ![](https://imgur.com/rAY89uN.png) | Leapfrog |||
-| ![](https://imgur.com/WqKbpbt.png) | Left for Dead |||
-| ![](https://imgur.com/phfR20S.png) | Legendary Survivor |||
-| ![](https://imgur.com/ks07Lha.png) | Looter |||
-| ![](https://imgur.com/lU4n1c7.png) | Made It Out Alive! |||
-| ![](https://imgur.com/qyS20id.png) | Master Survivor |||
-| ![](https://imgur.com/RWKKqqN.png) | Medic |||
-| ![](https://imgur.com/EAFHbrh.png) | Milk 'n' Cookies |||
-| ![](https://imgur.com/kDwjAzF.png) | Near-Death Experience |||
-| ![](https://imgur.com/UT0IlO2.png) | Nerves of Steel |||
-| ![](https://imgur.com/kbZ20PR.png) | No One Left Behind |||
-| ![](https://imgur.com/JeOHAtt.png) | Not Today |||
-| ![](https://imgur.com/MWKUWb6.png) | Outrun Evil |||
-| ![](https://imgur.com/9t24let.png) | Perfect Escape |||
-| ![](https://imgur.com/934JVvY.png) | Power Moves |||
-| ![](https://imgur.com/j5pMafo.png) | Rescue Mission |||
-| ![](https://imgur.com/lGJGFI5.png) | Resurgence |||
-| ![](https://imgur.com/EzpmDUi.png) | Risk It All |||
-| ![](https://imgur.com/t4rMNHZ.png) | Selfless Survival |||
-| ![](https://imgur.com/HkYlG96.png) | Sorted |||
-| ![](https://imgur.com/atO86BK.png) | Survival Treasures |||
-| ![](https://imgur.com/0uNBR56.png) | Taking One for the Team |||
-| ![](https://imgur.com/JPw1Erg.png) | Vulture |||
-| ![](https://imgur.com/E8TI0VF.png) | Whiffing to Success |||
-| ![](https://imgur.com/9FQGAfE.png) | Wounded Healer |||
+| ![](https://imgur.com/rs4pt4w.png) | Apt Survivor | Start a Trial with a full Load-out as a Survivor.<br/>(Equip 1 Item with 2 Add-ons, and 1 Offering before starting a Trial) | :heavy_check_mark: |
+| ![](https://imgur.com/nh29cOE.png) | Bodyguard | Take **30** *Protection Hits* while the Killer is carrying a Survivor. | :heavy_check_mark: |
+| ![](https://imgur.com/xVoAe3m.png) | Close Shave | Dodge **100** *Basic Attacks* or *Projectiles*. | :heavy_check_mark: |
+| ![](https://imgur.com/TcQWiUf.png) | Cutting Out | Wiggle out of the Killer's grasp **10 times**. | :heavy_check_mark: |
+| ![](https://imgur.com/KNQl6m3.png) | Deep Cleansing | Cleanse **100 Hex Totems**. | :heavy_check_mark: |
+| ![](https://imgur.com/gQRKf2F.png) | Dismantle | Break **50** individual **Hooks**. | :heavy_check_mark: |
+| ![](https://imgur.com/VFL5KnY.png) | Engineer | Repair **50** different **Generators** that have been damaged by the Killer. | :heavy_check_mark: |
+| ![](https://imgur.com/c0OV6rB.png) | Escape Artist | Successfully free yourself from the Hook and escape the Trial through the Exit Gates. | :heavy_check_mark: |
+| ![](https://imgur.com/Pf3k0hE.png) | Escaping the Nightmare | Open **25 Exit Gates**. | :heavy_check_mark: |
+| ![](https://imgur.com/LubJcF8.png) | Every Last Drop | Deplete **30 Items**. | :heavy_check_mark: |
+| ![](https://imgur.com/3w17NQX.png) | Expert Survivor | Reach **Rank 10** with any Survivor. | :heavy_check_mark: |
+| ![](https://imgur.com/nmEiyFC.png) | Handyman | Repair **100 Generators**. | :heavy_check_mark: |
+| ![](https://imgur.com/ItHuDSm.png) | Healthy Obsession | Heal the *Obsession* for **10 Health States**. | :heavy_check_mark: |
+| ![](https://imgur.com/FFFWpeU.png) | I've Got Your Back | Rescue **50 Survivors** from the **Hook**. | :heavy_check_mark: |
+| ![](https://imgur.com/Xtdnkc9.png) | Insult and Injury | Escape a chase **50** times after stunning the Killer with a Pallet in public matches. | :heavy_check_mark: |
+| ![](https://imgur.com/Hcl0xmR.png) | Item of Obsession | When you are the Killer's *Obsession*, escape the Trial through the **Exit Gates** as the last Survivor without losing a single drop of blood. | :heavy_check_mark: |
+| ![](https://imgur.com/rAY89uN.png) | Leapfrog | **Vault 200 Pallets** or **Windows** while being chased by the Killer. | :heavy_check_mark: |
+| ![](https://imgur.com/WqKbpbt.png) | Left for Dead | As the last Survivor alive, manage to repair the last remaining Generator and escape through the Exit Gates. | :heavy_check_mark: |
+| ![](https://imgur.com/phfR20S.png) | Legendary Survivor | Reach **Rank 1** with any Survivor. ||
+| ![](https://imgur.com/ks07Lha.png) | Looter | Unlock **100** Chests. | :heavy_check_mark: |
+| ![](https://imgur.com/lU4n1c7.png) | Made It Out Alive! | Escape **100** Trials alive. | :heavy_check_mark: |
+| ![](https://imgur.com/qyS20id.png) | Master Survivor | Reach **Rank 5** with any Survivor. | :heavy_check_mark: |
+| ![](https://imgur.com/RWKKqqN.png) | Medic | Heal other Survivors for **100** Health States. | :heavy_check_mark: |
+| ![](https://imgur.com/EAFHbrh.png) | Milk 'n' Cookies | Take **30** Items from the Chest inside the Basement. ||
+| ![](https://imgur.com/kDwjAzF.png) | Near-Death Experience | Escape **25** Trials alive while only having been downed once. | :heavy_check_mark: |
+| ![](https://imgur.com/UT0IlO2.png) | Nerves of Steel | Succeed **500** Skill Checks. | :heavy_check_mark: |
+| ![](https://imgur.com/kbZ20PR.png) | No One Left Behind | Rescue someone off the Hook after the Exit Gates have been powered. | :heavy_check_mark: |
+| ![](https://imgur.com/JeOHAtt.png) | Not Today | Unhook yourself **50** times. ||
+| ![](https://imgur.com/MWKUWb6.png) | Outrun Evil | Crawl your way out through the **Hatch**. | :heavy_check_mark: |
+| ![](https://imgur.com/9t24let.png) | Perfect Escape | With any Survivor, complete a Trial with at least **5,000 Bloodpoints** in each scoring Category. | :heavy_check_mark: |
+| ![](https://imgur.com/934JVvY.png) | Power Moves | Escape a Trial **8 times** while having **0 Perks** equipped and having repaired the equivalent of **1 Generator**. ||
+| ![](https://imgur.com/j5pMafo.png) | Rescue Mission | Rescue **5** Survivors from the Killer's Grasp using a Pallet to stun the Killer. | :heavy_check_mark: |
+| ![](https://imgur.com/lGJGFI5.png) | Resurgence | Heal other Survivors for **10** Health States while all Survivors are either injured, dying or hooked. | :heavy_check_mark: |
+| ![](https://imgur.com/EzpmDUi.png) | Risk It All | With any Survivor, enter The Fog and survive a Trial with an *Ultra Rare* Item or Add-on without a *White Ward* protecting it.<br/>Requires any of the following Unlockables:<br/>• Rainbow Map<br/>• Skeleton Key<br/>• Brand New Part<br/>• Odd Bulb<br/>• Anti-Haemorrhagic Syringe | :heavy_check_mark: |
+| ![](https://imgur.com/t4rMNHZ.png) | Selfless Survival | Heal **30** dying Survivors to the **Injured State**. | :heavy_check_mark: |
+| ![](https://imgur.com/HkYlG96.png) | Sorted | Spend more than **50%** of the Trial in the Injured State and live to tell the tale. | :heavy_check_mark: |
+| ![](https://imgur.com/atO86BK.png) | Survival Treasures | Escape a Trial and bring a new Item with you to [The Campfire](https://deadbydaylight.fandom.com/wiki/The_Campfire). | :heavy_check_mark: |
+| ![](https://imgur.com/0uNBR56.png) | Taking One for the Team | Take **250** *Protection Hits* within **10 metres** of a Hook. ||
+| ![](https://imgur.com/JPw1Erg.png) | Vulture | Get back to [The Campfire](https://deadbydaylight.fandom.com/wiki/The_Campfire) with an Item that another Survivor had brought into The Fog. | :heavy_check_mark: |
+| ![](https://imgur.com/E8TI0VF.png) | Whiffing to Success | Cause the Killer to miss **50** attacks just before vaulting an obstacle. | :heavy_check_mark: |
+| ![](https://imgur.com/9FQGAfE.png) | Wounded Healer | Heal other Survivors for **50** Health States while you are injured as well. | :heavy_check_mark: |
 
 ## Killer-Specific
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/NHEhaxf.png) | A Bite for The Entity |||
-| ![](https://imgur.com/2IDNIR5.png) | A Feast for The Entity |||
-| ![](https://imgur.com/KInKmSv.png) | Apt Killer |||
-| ![](https://imgur.com/p5TCncs.png) | Bloodbath |||
-| ![](https://imgur.com/gsfWEZ9.png) | Bound and Downed |||
-| ![](https://imgur.com/NjWWiik.png) | Broken Bodies |||
-| ![](https://imgur.com/0JvhaR8.png) | Butcherin' |||
-| ![](https://imgur.com/df4CM8d.png) | Cleansed in Agony |||
-| ![](https://imgur.com/IzloueT.png) | Conniption |||
-| ![](https://imgur.com/ByupQw2.png) | Cripple Them All |||
-| ![](https://imgur.com/V68ZQ3Z.png) | Death of Ignorance |||
-| ![](https://imgur.com/9J8etAq.png) | Denied! |||
-| ![](https://imgur.com/kFBT5CO.png) | Deranged Pursuit |||
-| ![](https://imgur.com/hEp2R3c.png) | Devoted Gatekeeping |||
-| ![](https://imgur.com/h10ACFN.png) | Dream Master |||
-| ![](https://imgur.com/FqSE9r5.png) | End of Days |||
-| ![](https://imgur.com/JWSuqTb.png) | Even Punishment |||
-| ![](https://imgur.com/ZjLV9Z2.png) | Evil Incarnate |||
-| ![](https://imgur.com/0M5a8pb.png) | Expert Killer |||
-| ![](https://imgur.com/hHi4dPq.png) | From the Void She Kills |||
-| ![](https://imgur.com/yeY3JmB.png) | Game Over |||
-| ![](https://imgur.com/aPS8Gqm.png) | Heavy Burden |||
-| ![](https://imgur.com/ilOSZ8g.png) | Holiday Get-Together |||
-| ![](https://imgur.com/C194QTK.png) | I See You |||
-| ![](https://imgur.com/ova4U3d.png) | I Want to Play a Game |||
-| ![](https://imgur.com/DyiSFm5.png) | In the Void She Walks |||
-| ![](https://imgur.com/JeqLnYp.png) | Jump Scares |||
-| ![](https://imgur.com/PTnWScH.png) | Legendary Killer |||
-| ![](https://imgur.com/KtYB7VD.png) | Mad House |||
-| ![](https://imgur.com/j5UthCU.png) | Master Killer |||
-| ![](https://imgur.com/BAjhEf3.png) | Multi-Tasker |||
-| ![](https://imgur.com/jsY367y.png) | One Thousand Cuts |||
-| ![](https://imgur.com/hBAgWWh.png) | Outrage |||
-| ![](https://imgur.com/5Ow93gz.png) | Party Crasher |||
-| ![](https://imgur.com/3MDBmBV.png) | Perfect Killing |||
-| ![](https://imgur.com/j4yfx9u.png) | Quick Draw |||
-| ![](https://imgur.com/tUDjXsO.png) | Savage Take-Down |||
-| ![](https://imgur.com/XHeQvzI.png) | Serial Killer |||
-| ![](https://imgur.com/9Y4HWwd.png) | Shocking Treatment |||
-| ![](https://imgur.com/nG9wPPG.png) | Silent Approach |||
-| ![](https://imgur.com/1LKGcoN.png) | Skilled Huntress |||
-| ![](https://imgur.com/H8ovAYw.png) | Smoked |||
-| ![](https://imgur.com/wH8vz4a.png) | Speed Kills |||
-| ![](https://imgur.com/JGHoKl5.png) | Swirling Death |||
-| ![](https://imgur.com/Dficc2J.png) | Tag Team |||
-| ![](https://imgur.com/NzRjAkQ.png) | Terminal Illness |||
-| ![](https://imgur.com/asTDL3R.png) | Texas BBQ |||
-| ![](https://imgur.com/RdpShE1.png) | The Grand Sacrifice |||
-| ![](https://imgur.com/PJzsJXv.png) | The Grind |||
-| ![](https://imgur.com/9FG8aN9.png) | The Man Behind the Bush |||
-| ![](https://imgur.com/ogTTVdc.png) | Totally Vulnerable |||
-| ![](https://imgur.com/lggzPDL.png) | Triggered |||
+| ![](https://imgur.com/NHEhaxf.png) | A Bite for The Entity | Sacrifice a total of **100** Survivors. | :heavy_check_mark: |
+| ![](https://imgur.com/2IDNIR5.png) | A Feast for The Entity | Sacrifice a total of **1,000** Survivors. ||
+| ![](https://imgur.com/KInKmSv.png) | Apt Killer | Start a Trial with a full Load-out as a Killer.<br/>Equip **2** Add-ons and **1** Offering before starting a Trial. | :heavy_check_mark: |
+| ![](https://imgur.com/p5TCncs.png) | Bloodbath | With [**The Oni**](https://deadbydaylight.fandom.com/wiki/Oni), down **75** Survivors with *Blood Fury*. ||
+| ![](https://imgur.com/gsfWEZ9.png) | Bound and Downed | With [**The Deathslinger**](https://deadbydaylight.fandom.com/wiki/Deathslinger), down **30** speared Survivors. | :heavy_check_mark: |
+| ![](https://imgur.com/NjWWiik.png) | Broken Bodies | Hook **10** Survivors while all others are injured. | :heavy_check_mark: |
+| ![](https://imgur.com/0JvhaR8.png) | Butcherin' | With [**The Cannibal**](https://deadbydaylight.fandom.com/wiki/Cannibal), chainsaw **100** Survivors. ||
+| ![](https://imgur.com/df4CM8d.png) | Cleansed in Agony | With [**The Executioner**](https://deadbydaylight.fandom.com/wiki/Executioner), ensnare **30** Survivors in [Cages of Atonement](https://deadbydaylight.fandom.com/wiki/Cages_of_Atonement). ||
+| ![](https://imgur.com/IzloueT.png) | Conniption | With [**The Spirit**](https://deadbydaylight.fandom.com/wiki/Spirit), down **30** Survivors coming out of *Yamaoka's Haunting*. ||
+| ![](https://imgur.com/ByupQw2.png) | Cripple Them All | With [**The Trapper**](https://deadbydaylight.fandom.com/wiki/Trapper), grab **100** trapped Survivors directly out of the [Bear Trap](https://deadbydaylight.fandom.com/wiki/Bear_Trap). ||
+| ![](https://imgur.com/V68ZQ3Z.png) | Death of Ignorance | Down **15** Survivors suffering from the **_Oblivious_** Status Effect. | :heavy_check_mark: |
+| ![](https://imgur.com/9J8etAq.png) | Denied! | Close the Hatch **30** times. | :heavy_check_mark: |
+| ![](https://imgur.com/kFBT5CO.png) | Deranged Pursuit | With **The Legion**, down **25** individual Survivors affected by the **_Deep Wound_** Status Effect. ||
+| ![](https://imgur.com/hEp2R3c.png) | Devoted Gatekeeping | Sacrifice all Survivors **25 times** before the last Generator was repaired. | :heavy_check_mark: |
+| ![](https://imgur.com/h10ACFN.png) | Dream Master | With **The Nightmare**, pull **200** Survivors into the [Dream World](https://deadbydaylight.fandom.com/wiki/Dream_World). ||
+| ![](https://imgur.com/FqSE9r5.png) | End of Days | Hook **15** Survivors during the [Endgame Collapse](https://deadbydaylight.fandom.com/wiki/Endgame_Collapse). | :heavy_check_mark: |
+| ![](https://imgur.com/ZjLV9Z2.png) | Evil Incarnate | With **The Shape**, kill **all** Survivors with [Evil Within III](https://deadbydaylight.fandom.com/wiki/Evil_Within_III) in a single Trial.<br/>Requires the [*Judith's Tombstone*](https://deadbydaylight.fandom.com/wiki/Judith%27s_Tombstone) Add-on in order to be obtained and is best combined with [*Fragrant Tuft of Hair*](https://deadbydaylight.fandom.com/wiki/Fragrant_Tuft_of_Hair) and [*Play with Your Food*](https://deadbydaylight.fandom.com/wiki/Play_with_Your_Food) to counter-act the movement speed de-buff of *Judith's Tombstone*.<br/>Killing a Survivor with *Evil Within III* requires walking up very close to a Survivor and performing a successful Quick Attack (a Lunge Attack will put the Survivor into the Dying State instead), which will trigger the [*Memento Mori*](https://deadbydaylight.fandom.com/wiki/Memento_Mori) animation. Killing a Survivor does ***not*** count as an offensive action and thus does not deplete Tokens from *Play with Your Food*. ||
+| ![](https://imgur.com/JWSuqTb.png) | Even Punishment | With **The Hag**, hit **all** Survivors at least once after teleporting to *Phantasm Traps* in a single Trial. | :heavy_check_mark: |
+| ![](https://imgur.com/0M5a8pb.png) | Expert Killer | Reach **Rank 10** with any Killer. | :heavy_check_mark: |
+| ![](https://imgur.com/hHi4dPq.png) | From the Void She Kills | Chain at least **3** *Blinks* together and interrupt a Survivor, grabbing them successfully.<br/>Requires equipping the [*Torn Bookmark*](https://deadbydaylight.fandom.com/wiki/Torn_Bookmark) Add-on. ||
+| ![](https://imgur.com/yeY3JmB.png) | Game Over | Sacrifice or kill **30** Survivors after the last Generator has been powered. | :heavy_check_mark: |
+| ![](https://imgur.com/aPS8Gqm.png) | Heavy Burden | Hit **25** individual Survivors while carrying another Survivor. | :heavy_check_mark: |
+| ![](https://imgur.com/ilOSZ8g.png) | Holiday Get-Together | Have at least **3** Survivors hooked in the Basement in a single Trial. | :heavy_check_mark: |
+| ![](https://imgur.com/C194QTK.png) | I See You | Down **30** Survivors suffering from the ***Exposed*** Status Effect. | :heavy_check_mark: |
+| ![](https://imgur.com/ova4U3d.png) | I Want to Play a Game | With **The Pig**, put **125** *Reverse Bear Traps* on Survivors. ||
+| ![](https://imgur.com/DyiSFm5.png) | In the Void She Walks | With **The Nurse**, successfully land **500** *Blink Attacks* or a *Blink Interrupts*. ||
+| ![](https://imgur.com/JeqLnYp.png) | Jump Scares | With **The Wraith**, land **100** *Surprise Attacks* on Survivors coming out of the Cloak. ||
+| ![](https://imgur.com/PTnWScH.png) | Legendary Killer | Reach **Rank 1** with any Killer. ||
+| ![](https://imgur.com/KtYB7VD.png) | Mad House | With **The Doctor**, bring **all** Survivors to [*Madness*](https://deadbydaylight.fandom.com/wiki/Madness) *Tier III* at least once in a single Trial. ||
+| ![](https://imgur.com/j5UthCU.png) | Master Killer | Reach **Rank 5** with any Killer. ||
+| ![](https://imgur.com/BAjhEf3.png) | Multi-Tasker | Down **30** Survivors while carrying another Survivor in public matches. ||
+| ![](https://imgur.com/jsY367y.png) | One Thousand Cuts | Deal maximum Laceration on Survivors **50** times in public matches. ||
+| ![](https://imgur.com/hBAgWWh.png) | Outrage | Damage **100** Survivors who dropped a Pallet during a Chase. | :heavy_check_mark: |
+| ![](https://imgur.com/5Ow93gz.png) | Party Crasher | Damage **100** Generators while any Survivor is hooked. | :heavy_check_mark: |
+| ![](https://imgur.com/3MDBmBV.png) | Perfect Killing | With any Killer, complete a Trial with at least **5,000 Bloodpoints** in each scoring Category. | :heavy_check_mark: |
+| ![](https://imgur.com/j4yfx9u.png) | Quick Draw | Interrupt **10** Survivors cleansing a Totem. | :heavy_check_mark: |
+| ![](https://imgur.com/tUDjXsO.png) | Savage Take-Down | With **The Demogorgon**, down **30** Survivors with *Shred*. ||
+| ![](https://imgur.com/XHeQvzI.png) | Serial Killer | Sacrifice **30** ***Obsessions***. | :heavy_check_mark: |
+| ![](https://imgur.com/9Y4HWwd.png) | Shocking Treatment | With **The Doctor**, land **500** *Shock Therapy* Attacks. ||
+| ![](https://imgur.com/nG9wPPG.png) | Silent Approach | Interrupt and grab **25** Survivors while they are repairing Generators. ||
+| ![](https://imgur.com/1LKGcoN.png) | Skilled Huntress | With **The Huntress**, down **20** Survivors using *Hunting Hatchets* from at least **24 metres away**. ||
+| ![](https://imgur.com/H8ovAYw.png) | Smoked | With **The Clown**, down **100** Survivors intoxicated by [*The Afterpiece Tonic*](https://deadbydaylight.fandom.com/wiki/The_Afterpiece_Tonic). ||
+| ![](https://imgur.com/wH8vz4a.png) | Speed Kills | With **The Blight**, hit **30** Survivors with a *Lethal Rush*. ||
+| ![](https://imgur.com/JGHoKl5.png) | Swirling Death | With **The Huntress**, throw **1,000** *Hunting Hatchets*. | :heavy_check_mark: |
+| ![](https://imgur.com/Dficc2J.png) | Tag Team | With **The Twins**, down **10** Survivors while **Victor** is latched onto them. ||
+| ![](https://imgur.com/NzRjAkQ.png) | Terminal Illness | With **The Plague**, down **50** Survivors affected by the maximum *Sickness* level. ||
+| ![](https://imgur.com/asTDL3R.png) | Texas BBQ | Hook **25** Survivors in the Basement. | :heavy_check_mark: |
+| ![](https://imgur.com/RdpShE1.png) | The Grand Sacrifice | Sacrifice **all** Survivors in a single Trial. | :heavy_check_mark: |
+| ![](https://imgur.com/PJzsJXv.png) | The Grind | With **The Hillbilly**, chainsaw **100** Survivors. ||
+| ![](https://imgur.com/9FG8aN9.png) | The Man Behind the Bush | With **The Shape**, stalk Survivors for **300** [*Evil Within*](https://deadbydaylight.fandom.com/wiki/Evil_Within) Tier-ups. ||
+| ![](https://imgur.com/ogTTVdc.png) | Totally Vulnerable | With **The Ghost Face**, down **50** *Marked* Survivors. ||
+| ![](https://imgur.com/lggzPDL.png) | Triggered | With **The Hag**, have Survivors trigger **300** *Phantasm Traps*. | :heavy_check_mark: |
 
 ## Progression
 
