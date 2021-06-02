@@ -123,62 +123,62 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description | Obtained |
 |-------|:-----------:|-------------|:--------:|
-| ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with **Ace Visconti** using only his Unique Perks:<br/>• Open-Handed<br/>• Up the Ante<br/>• Ace in the Hole ||
-| ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with **Adam Francis** using only his Unique Perks:<br/>• Diversion<br/>• Deliverance<br/>• Autodidact ||
-| ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with **Ash Williams** using only his Unique Perks:<br/>• Flip-Flop<br/>• Buckle Up<br/>• Mettle of Man ||
-| ![](https://imgur.com/sNLSFFK.png) | Adept Bill | Escape with **Bill Overbeck** using only his Unique Perks:<br/>• Left Behind<br/>• Borrowed Time<br/>• Unbreakable ||
-| ![](https://imgur.com/2fFSqHh.png) | Adept Cheryl | Escape with **Cheryl Mason** using only her Unique Perks:<br/>• Soul Guard<br/>• Blood Pact<br/>• Repressed Alliance ||
-| ![](https://imgur.com/9G4aVPs.png) | Adept Claudette | Escape with **Claudette Morel** using only her Unique Perks:<br/>• Empathy<br/>• Botany Knowledge<br/>• Self-Care ||
-| ![](https://imgur.com/5S1T2KW.png) | Adept David | Escape with **David King** using only his Unique Perks:<br/>• We're Gonna Live Foreve<br/>• Dead Hard<br/>• No Mither ||
-| ![](https://imgur.com/fH4v32l.png) | Adept Dwight | Escape with **Dwight Fairfield** using only his Unique Perks:<br/>• Bond<br/>• Prove Thyself<br/>• Leader ||
-| ![](https://imgur.com/IlqsDud.png) | Adept Élodie | Escape with **Élodie Rakoto** using only her Unique Perks:<br/>• Appraisal<br/>• Deception<br/>• Power Struggle ||
-| ![](https://imgur.com/MqiGUxI.png) | Adept Felix | Escape with **Felix Richter** using only his Unique Perks:<br/>• Visionary<br/>• Desperate Measures<br/>• Built to Last ||
-| ![](https://imgur.com/Jj9EEKK.png) | Adept Jake | Escape with **Jake Park** using only his Unique Perks:<br/>• Iron Will<br/>• Calm Spirit<br/>• Saboteur ||
-| ![](https://imgur.com/ytInTEF.png) | Adept Jane | Escape with **Jane Romero** using only her Unique Perks:<br/>• Solidarity<br/>• Poised<br/>• Head On | :heavy_check_mark: |
-| ![](https://imgur.com/p0777Hl.png) | Adept Jeff | Escape with **Jeff Johansen** using only his Unique Perks:<br/>• Breakdown<br/>• Aftercare<br/>• Distortion ||
-| ![]() | Adept Jill | Escape with **Jill Valentine** using only her Unique Perks:<br/>• Counterforce<br/>• Resurgence<br/>• Blast Mine ||
-| ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with **Kate Denson** using only her Unique Perks:<br/>• Dance With Me<br/>• Windows of Opportunity<br/>• Boil Over ||
-| ![](https://imgur.com/skiIAX5.png) | Adept Laurie | Escape with **Laurie Strode** using only her Unique Perks:<br/>• Sole Survivor<br/>• Object of Obsession<br/>• Decisive Strike ||
-| ![]() | Adept Leon | Escape with **Leon Scott Kennedy** using only his Unique Perks:<br/>• Bite the Bullet<br/>• Flashbang<br/>• Rookie Spirit ||
-| ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with **Meg Thomas** using only her Unique Perks:<br/>• Quick & Quiet<br/>• Sprint Burst<br/>• Adrenaline | :heavy_check_mark: |
-| ![](https://imgur.com/4Fz7PHb.png) | Adept Min | Escape with **Feng Min** using only her Unique Perks:<br/>• Technician<br/>• Lithe<br/>• Alert ||
-| ![](https://imgur.com/6srLoHW.png) | Adept Nancy | Escape with **Nancy Wheeler** using only her Unique Perks:<br/>• Better Together<br/>• Fixated<br/>• Inner Strength ||
-| ![](https://imgur.com/hPGMqlv.png) | Adept Nea | Escape with **Nea Karlsson** using only her Unique Perks:<br/>• Balanced Landing<br/>• Urban Evasion<br/>• Streetwise ||
-| ![](https://imgur.com/dSrzIHX.png) | Adept Quentin | Escape with **Quentin Smith** using only his Unique Perks:<br/>• Wake Up!<br/>• Pharmacy<br/>• Vigil ||
-| ![](https://imgur.com/Je2EBkJ.png) | Adept Steve | Escape with **Steve Harrington** using only his Unique Perks:<br/>• Babysitter<br/>• Camaraderie<br/>• Second Wind ||
-| ![](https://imgur.com/HN130v4.png) | Adept Tapp | Escape with **David Tapp** using only his Unique Perks:<br/>• Tenacity<br/>• Detective's Hunch<br/>• Stake Out ||
-| ![](https://imgur.com/Z9NnAnm.png) | Adept Yui | Escape with **Yui Kimura** using only her Unique Perks:<br/>• Lucky Break<br/>• Any Means Necessary<br/>• Breakout ||
-| ![](https://imgur.com/gd82voS.png) | Adept Yun-Jin | Escape with **Yun-Jin Lee** using only her Unique Perks:<br/>• Fast Track<br/>• Smash Hit<br/>• Self-Preservation ||
-| ![](https://imgur.com/GQ3j548.png) | Adept Zarina | Escape with **Zarina Kassir** using only her Unique Perks:<br/>• Off the Record<br/>• Red Herring<br/>• For the People ||
+| ![](https://imgur.com/RXWunHh.png) | Adept Ace | Escape with [**Ace Visconti**](https://bit.ly/3pdOfaj) using only his Unique Perks:<br/>• [Open-Handed](https://bit.ly/34JG63W)<br/>• [Up the Ante](https://bit.ly/3uGgsaZ)<br/>• [Ace in the Hole](https://bit.ly/2STtmoI) ||
+| ![](https://imgur.com/rNmZy9A.png) | Adept Adam | Escape with [**Adam Francis**](https://bit.ly/3pfnEKk) using only his Unique Perks:<br/>• [Diversion]()<br/>• [Deliverance]()<br/>• [Autodidact]() ||
+| ![](https://imgur.com/loveBLC.png) | Adept Ash | Escape with [**Ash Williams**](https://bit.ly/3fEx8LL) using only his Unique Perks:<br/>• [Flip-Flop]()<br/>• [Buckle Up]()<br/>• [Mettle of Man]() ||
+| ![](https://imgur.com/sNLSFFK.png) | Adept Bill | Escape with [**Bill Overbeck**](https://bit.ly/2RdOqpB) using only his Unique Perks:<br/>• [Left Behind]()<br/>• [Borrowed Time]()<br/>• [Unbreakable]() ||
+| ![](https://imgur.com/2fFSqHh.png) | Adept Cheryl | Escape with [**Cheryl Mason**](https://bit.ly/3fFlX5E) using only her Unique Perks:<br/>• [Soul Guard]()<br/>• [Blood Pact]()<br/>• [Repressed Alliance]() ||
+| ![](https://imgur.com/9G4aVPs.png) | Adept Claudette | Escape with [**Claudette Morel**](https://bit.ly/2Rkg3gY) using only her Unique Perks:<br/>• [Empathy]()<br/>• [Botany Knowledge]()<br/>• [Self-Care]() ||
+| ![](https://imgur.com/5S1T2KW.png) | Adept David | Escape with [**David King**](https://bit.ly/3pcT3wI) using only his Unique Perks:<br/>• [We're Gonna Live Forever]()<br/>• [Dead Hard]()<br/>• [No Mither]() ||
+| ![](https://imgur.com/fH4v32l.png) | Adept Dwight | Escape with [**Dwight Fairfield**](https://bit.ly/3iiQBmO) using only his Unique Perks:<br/>• [Bond]()<br/>• [Prove Thyself]()<br/>• [Leader]() ||
+| ![](https://imgur.com/IlqsDud.png) | Adept Élodie | Escape with [**Élodie Rakoto**](https://bit.ly/3cuBwez) using only her Unique Perks:<br/>• [Appraisal]()<br/>• [Deception]()<br/>• [Power Struggle]() ||
+| ![](https://imgur.com/MqiGUxI.png) | Adept Felix | Escape with [**Felix Richter**](https://bit.ly/3cdsKkJ) using only his Unique Perks:<br/>• [Visionary]()<br/>• [Desperate Measures]()<br/>• [Built to Last]() ||
+| ![](https://imgur.com/Jj9EEKK.png) | Adept Jake | Escape with [**Jake Park**](https://bit.ly/2RfXKth) using only his Unique Perks:<br/>• [Iron Will]()<br/>• [Calm Spirit]()<br/>• [Saboteur]() ||
+| ![](https://imgur.com/ytInTEF.png) | Adept Jane | Escape with [**Jane Romero**](https://bit.ly/3uDw7rC) using only her Unique Perks:<br/>• [Solidarity]()<br/>• [Poised]()<br/>• [Head On]() | :heavy_check_mark: |
+| ![](https://imgur.com/p0777Hl.png) | Adept Jeff | Escape with [**Jeff Johansen**](https://bit.ly/3uDWT3f) using only his Unique Perks:<br/>• [Breakdown]()<br/>• [Aftercare]()<br/>• [Distortion]() ||
+| ![]() | Adept Jill | Escape with [**Jill Valentine**](https://bit.ly/2RfcgBn) using only her Unique Perks:<br/>• [Counterforce]()<br/>• [Resurgence]()<br/>• [Blast Mine]() ||
+| ![](https://imgur.com/O80rhT5.png) | Adept Kate | Escape with [**Kate Denson**](https://bit.ly/2STaQgf) using only her Unique Perks:<br/>• [Dance With Me]()<br/>• [Windows of Opportunity]()<br/>• [Boil Over]() ||
+| ![](https://imgur.com/skiIAX5.png) | Adept Laurie | Escape with [**Laurie Strode**](https://bit.ly/2SS5OAB) using only her Unique Perks:<br/>• [Sole Survivor]()<br/>• [Object of Obsession]()<br/>• [Decisive Strike]() ||
+| ![]() | Adept Leon | Escape with [**Leon Scott Kennedy**](https://bit.ly/2RcWC9C) using only his Unique Perks:<br/>• [Bite the Bullet]()<br/>• [Flashbang]()<br/>• [Rookie Spirit]() ||
+| ![](https://imgur.com/6jGULzD.png) | Adept Meg | Escape with [**Meg Thomas**](https://bit.ly/3uJhaEu) using only her Unique Perks:<br/>• [Quick & Quiet]()<br/>• [Sprint Burst]()<br/>• [Adrenaline]() | :heavy_check_mark: |
+| ![](https://imgur.com/4Fz7PHb.png) | Adept Min | Escape with [**Feng Min**](https://bit.ly/3fFKK9w) using only her Unique Perks:<br/>• [Technician]()<br/>• [Lithe]()<br/>• [Alert]() ||
+| ![](https://imgur.com/6srLoHW.png) | Adept Nancy | Escape with [**Nancy Wheeler**](https://bit.ly/2SQHCP6) using only her Unique Perks:<br/>• [Better Together]()<br/>• [Fixated]()<br/>• [Inner Strength]() ||
+| ![](https://imgur.com/hPGMqlv.png) | Adept Nea | Escape with [**Nea Karlsson**](https://bit.ly/2SQHvTG) using only her Unique Perks:<br/>• [Balanced Landing]()<br/>• [Urban Evasion]()<br/>• [Streetwise]() ||
+| ![](https://imgur.com/dSrzIHX.png) | Adept Quentin | Escape with [**Quentin Smith**](https://bit.ly/3uDXyBL) using only his Unique Perks:<br/>• [Wake Up!]()<br/>• [Pharmacy]()<br/>• [Vigil]() ||
+| ![](https://imgur.com/Je2EBkJ.png) | Adept Steve | Escape with [**Steve Harrington**](https://bit.ly/3fIKcjd) using only his Unique Perks:<br/>• [Babysitter]()<br/>• [Camaraderie]()<br/>• [Second Wind]() ||
+| ![](https://imgur.com/HN130v4.png) | Adept Tapp | Escape with [**David Tapp**](https://bit.ly/34IitZE) using only his Unique Perks:<br/>• [Tenacity]()<br/>• [Detective's Hunch]()<br/>• [Stake Out]() ||
+| ![](https://imgur.com/Z9NnAnm.png) | Adept Yui | Escape with [**Yui Kimura**](https://bit.ly/34JIurq) using only her Unique Perks:<br/>• [Lucky Break]()<br/>• [Any Means Necessary]()<br/>• [Breakout]() ||
+| ![](https://imgur.com/gd82voS.png) | Adept Yun-Jin | Escape with [**Yun-Jin Lee**](https://bit.ly/3vK7oTU) using only her Unique Perks:<br/>• [Fast Track]()<br/>• [Smash Hit]()<br/>• [Self-Preservation]() ||
+| ![](https://imgur.com/GQ3j548.png) | Adept Zarina | Escape with [**Zarina Kassir**](https://bit.ly/34D7MYv) using only her Unique Perks:<br/>• [Off the Record]()<br/>• [Red Herring]()<br/>• [For the People]() ||
 
 ## Adept Killer
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with **The Blight** using only his Unique Perks:<br/>• Dragon's Grip<br/>• Hex: Blood Favour<br/>• Hex: Undying ||
-| ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with **The Cannibal** using only his Unique Perks:<br/>• Knock Out<br/>• Barbecue & Chilli<br/>• Franklin's Demise ||
-| ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with **The Clown** using only his Unique Perks:<br/>• Bamboozle<br/>• Coulrophobia<br/>• Pop Goes the Weasel ||
-| ![](https://imgur.com/7MzDTUe.png) | Adept Deathslinger | Achieve a *Merciless Victory* with **The Deathslinger** using only his Unique Perks:<br/>• Gearhead<br/>• Dead Man's Switch<br/>• Hex: Retribution ||
-| ![](https://imgur.com/ZeydOKo.png) | Adept Demogorgon | Achieve a *Merciless Victory* with **The Demogorgon** using only his Unique Perks:<br/>• Surge<br/>• Cruel Limits<br/>• Mindbreaker ||
-| ![](https://imgur.com/eRhsJGR.png) | Adept Doctor | Achieve a *Merciless Victory* with **The Doctor** using only his Unique Perks:<br/>• Overwhelming Presence<br/>• Monitor & Abuse<br/>• Overcharge ||
-| ![](https://imgur.com/WVEI9Oy.png) | Adept Executioner | Achieve a *Merciless Victory* with **The Executioner** using only his Unique Perks:<br/>• Forced Penance<br/>• Trail of Torment<br/>• Deathbound ||
-| ![](https://imgur.com/j1BaQVV.png) | Adept Ghost Face | Achieve a *Merciless Victory* with **The Ghost Face** using only his Unique Perks:<br/>• I'm All Ears<br/>• Thrilling Tremors<br/>• Furtive Chase ||
-| ![](https://imgur.com/mcpISmb.png) | Adept Hag | Achieve a *Merciless Victory* with **The Hag** using only her Unique Perks:<br/>• Hex: The Third Seal<br/>• Hex: Ruin<br/>• Hex: Devour Hope ||
-| ![](https://imgur.com/JtzJ0ok.png) | Adept Hillbilly | Achieve a *Merciless Victory* with **The Hillbilly** using only his Unique Perks:<br/>• Enduring<br/>• Lightborn<br/>• Tinkerer ||
-| ![](https://imgur.com/hUju1A2.png) | Adept Huntress | Achieve a *Merciless Victory* with **The Huntress** using only her Unique Perks:<br/>• Beast of Prey<br/>• Territorial Imperative<br/>• Hex: Huntress Lullaby ||
-| ![](https://imgur.com/YPhK5Fo.png) | Adept Legion | Achieve a *Merciless Victory* with **The Legion** using only his Unique Perks:<br/>• Discordance<br/>• Mad Grit<br/>• Iron Maiden ||
-| ![]() | Adept Nemesis | Achieve a *Merciless Victory* with **The Nemesis** using only his Unique Perks:<br/>• Lethal Pursuer<br/>• Hysteria<br/>• Eruption ||
-| ![](https://imgur.com/MYwcQXw.png) | Adept Nightmare | Achieve a *Merciless Victory* with **The Nightmare** using only his Unique Perks:<br/>• Fire Up<br/>• Remember Me<br/>• Blood Warden ||
-| ![](https://imgur.com/yZoLHs1.png) | Adept Nurse | Achieve a *Merciless Victory* with **The Nurse** using only her Unique Perks:<br/>• Stridor<br/>• Thanatophobia<br/>• A Nurse's Calling ||
-| ![](https://imgur.com/PR1no31.png) | Adept Oni | Achieve a *Merciless Victory* with **The Oni** using only his Unique Perks:<br/>• Zanshin Tactics<br/>• Blood Echo<br/>• Nemesis ||
-| ![](https://imgur.com/UI3nSeF.png) | Adept Pig | Achieve a *Merciless Victory* with **The Pig** using only her Unique Perks:<br/>• Hangman's Trick<br/>• Surveillance<br/>• Make Your Choice ||
-| ![](https://imgur.com/AyoTWMO.png) | Adept Plague | Achieve a *Merciless Victory* with **The Plague** using only her Unique Perks:<br/>• Corrupt Intervention<br/>• Infectious Fright<br/>• Dark Devotion ||
-| ![](https://imgur.com/9oDpoRg.png) | Adept Shape | Achieve a *Merciless Victory* with **The Shape** using only his Unique Perks:<br/>• Save the Best for Last<br/>• Play with Your Food<br/>• Dying Light ||
-| ![](https://imgur.com/oo9KvTJ.png) | Adept Spirit | Achieve a *Merciless Victory* with **The Spirit** using only her Unique Perks:<br/>• Spirit Fury<br/>• Hex: Haunted Ground<br/>• Rancor ||
-| ![](https://imgur.com/vQ0NViA.png) | Adept Trapper | Achieve a *Merciless Victory* with **The Trapper** using only his Unique Perks:<br/>• Unnerving Presence<br/>• Brutal Strength<br/>• Agitation ||
-| ![](https://imgur.com/cXqaLHe.png) | Adept Twins | Achieve a *Merciless Victory* with **The Twins** using only their Unique Perks:<br/>• Hoarder<br/>• Oppression<br/>• Coup de Grâce ||
-| ![](https://imgur.com/Xk84XLW.png) | Adept Trickster | Achieve a *Merciless Victory* with **The Trickster** using only his Unique Perks:<br/>• Starstruck<br/>• Hex: Crowd Control<br/>• No Way Out ||
-| ![](https://imgur.com/4dxCy6X.png) | Adept Wraith | Achieve a *Merciless Victory* with **The Wraith** using only his Unique Perks:<br/>• Predator<br/>• Bloodhound<br/>• Shadowborn ||
+| ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with [**The Blight**]() using only his Unique Perks:<br/>• [Dragon's Grip]()<br/>• [Hex: Blood Favour]()<br/>• [Hex: Undying]() ||
+| ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with [**The Cannibal**]() using only his Unique Perks:<br/>• [Knock Out]()<br/>• [Barbecue & Chilli]()<br/>• [Franklin's Demise]() ||
+| ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with [**The Clown**]() using only his Unique Perks:<br/>• [Bamboozle]()<br/>• [Coulrophobia]()<br/>• [Pop Goes the Weasel]() ||
+| ![](https://imgur.com/7MzDTUe.png) | Adept Deathslinger | Achieve a *Merciless Victory* with [**The Deathslinger**]() using only his Unique Perks:<br/>• [Gearhead]()<br/>• [Dead Man's Switch]()<br/>• [Hex: Retribution]() ||
+| ![](https://imgur.com/ZeydOKo.png) | Adept Demogorgon | Achieve a *Merciless Victory* with [**The Demogorgon**]() using only his Unique Perks:<br/>• [Surge]()<br/>• [Cruel Limits]()<br/>• [Mindbreaker]() ||
+| ![](https://imgur.com/eRhsJGR.png) | Adept Doctor | Achieve a *Merciless Victory* with [**The Doctor**]() using only his Unique Perks:<br/>• [Overwhelming Presence]()<br/>• [Monitor & Abuse]()<br/>• [Overcharge]() ||
+| ![](https://imgur.com/WVEI9Oy.png) | Adept Executioner | Achieve a *Merciless Victory* with [**The Executioner**]() using only his Unique Perks:<br/>• [Forced Penance]()<br/>• [Trail of Torment]()<br/>• [Deathbound]() ||
+| ![](https://imgur.com/j1BaQVV.png) | Adept Ghost Face | Achieve a *Merciless Victory* with [**The Ghost Face**]() using only his Unique Perks:<br/>• [I'm All Ears]()<br/>• [Thrilling Tremors]()<br/>• [Furtive Chase]() ||
+| ![](https://imgur.com/mcpISmb.png) | Adept Hag | Achieve a *Merciless Victory* with [**The Hag**]() using only her Unique Perks:<br/>• [Hex: The Third Seal]()<br/>• [Hex: Ruin]()<br/>• [Hex: Devour Hope]() ||
+| ![](https://imgur.com/JtzJ0ok.png) | Adept Hillbilly | Achieve a *Merciless Victory* with [**The Hillbilly**]() using only his Unique Perks:<br/>• [Enduring]()<br/>• [Lightborn]()<br/>• [Tinkerer]() ||
+| ![](https://imgur.com/hUju1A2.png) | Adept Huntress | Achieve a *Merciless Victory* with [**The Huntress**]() using only her Unique Perks:<br/>• [Beast of Prey]()<br/>• [Territorial Imperative]()<br/>• [Hex: Huntress Lullaby]() ||
+| ![](https://imgur.com/YPhK5Fo.png) | Adept Legion | Achieve a *Merciless Victory* with [**The Legion**]() using only his Unique Perks:<br/>• [Discordance]()<br/>• [Mad Grit]()<br/>• [Iron Maiden]() ||
+| ![]() | Adept Nemesis | Achieve a *Merciless Victory* with [**The Nemesis**]() using only his Unique Perks:<br/>• [Lethal Pursuer]()<br/>• [Hysteria]()<br/>• [Eruption]() ||
+| ![](https://imgur.com/MYwcQXw.png) | Adept Nightmare | Achieve a *Merciless Victory* with [**The Nightmare**]() using only his Unique Perks:<br/>• [Fire Up]()<br/>• [Remember Me]()<br/>• [Blood Warden]() ||
+| ![](https://imgur.com/yZoLHs1.png) | Adept Nurse | Achieve a *Merciless Victory* with [**The Nurse**]() using only her Unique Perks:<br/>• [Stridor]()<br/>• [Thanatophobia]()<br/>• [A Nurse's Calling]() ||
+| ![](https://imgur.com/PR1no31.png) | Adept Oni | Achieve a *Merciless Victory* with [**The Oni**]() using only his Unique Perks:<br/>• [Zanshin Tactics]()<br/>• [Blood Echo]()<br/>• [Nemesis]() ||
+| ![](https://imgur.com/UI3nSeF.png) | Adept Pig | Achieve a *Merciless Victory* with [**The Pig**]() using only her Unique Perks:<br/>• [Hangman's Trick]()<br/>• [Surveillance]()<br/>• [Make Your Choice]() ||
+| ![](https://imgur.com/AyoTWMO.png) | Adept Plague | Achieve a *Merciless Victory* with [**The Plague**]() using only her Unique Perks:<br/>• [Corrupt Intervention]()<br/>• [Infectious Fright]()<br/>• [Dark Devotion]() ||
+| ![](https://imgur.com/9oDpoRg.png) | Adept Shape | Achieve a *Merciless Victory* with [**The Shape**]() using only his Unique Perks:<br/>• [Save the Best for Last]()<br/>• [Play with Your Food]()<br/>• [Dying Light]() ||
+| ![](https://imgur.com/oo9KvTJ.png) | Adept Spirit | Achieve a *Merciless Victory* with [**The Spirit**]() using only her Unique Perks:<br/>• [Spirit Fury]()<br/>• [Hex: Haunted Ground]()<br/>• [Rancor]() ||
+| ![](https://imgur.com/vQ0NViA.png) | Adept Trapper | Achieve a *Merciless Victory* with [**The Trapper**]() using only his Unique Perks:<br/>• [Unnerving Presence]()<br/>• [Brutal Strength]()<br/>• [Agitation]() ||
+| ![](https://imgur.com/cXqaLHe.png) | Adept Twins | Achieve a *Merciless Victory* with [**The Twins**]() using only their Unique Perks:<br/>• [Hoarder]()<br/>• [Oppression]()<br/>• [Coup de Grâce]() ||
+| ![](https://imgur.com/Xk84XLW.png) | Adept Trickster | Achieve a *Merciless Victory* with [**The Trickster**]() using only his Unique Perks:<br/>• [Starstruck]()<br/>• [Hex: Crowd Control]()<br/>• [No Way Out]() ||
+| ![](https://imgur.com/4dxCy6X.png) | Adept Wraith | Achieve a *Merciless Victory* with [**The Wraith**]() using only his Unique Perks:<br/>• [Predator]()<br/>• [Bloodhound]()<br/>• [Shadowborn]() ||
 
 ## Hidden
 
@@ -317,15 +317,15 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/Okw6D6x.png) | Bloody Millionaire |||
-| ![](https://imgur.com/XoD4Ba4.png) | Getting the Hang of It |||
-| ![](https://imgur.com/7idhp3p.png) | Gifts for The Fog |||
-| ![](https://imgur.com/1yXi961.png) | Happy Holidays |||
-| ![](https://imgur.com/3l7alfb.png) | I |||
-| ![](https://imgur.com/0HDjaCg.png) | II |||
-| ![](https://imgur.com/nLeMOep.png) | III |||
-| ![](https://imgur.com/MSGc45u.png) | III-50 |||
-| ![](https://imgur.com/FdIdW7Y.png) | It Wakes |||
-| ![](https://imgur.com/LxAiJfA.png) | Not Half Bad |||
-| ![](https://imgur.com/LW2UK9L.png) | Skillful |||
-| ![](https://imgur.com/LAX7FSN.png) | Zealous |||
+| ![](https://imgur.com/3l7alfb.png) | I | Reach **Prestige I** with any Character. ||
+| ![](https://imgur.com/0HDjaCg.png) | II | Reach **Prestige II** with any Character. ||
+| ![](https://imgur.com/nLeMOep.png) | III | Reach **Prestige III** with any Character. ||
+| ![](https://imgur.com/MSGc45u.png) | III-50 | Reach **Level 50** with any **Prestige III** Character. ||
+| ![](https://imgur.com/FdIdW7Y.png) | It Wakes | Reach **Level 10** with any Character. ||
+| ![](https://imgur.com/LxAiJfA.png) | Not Half Bad | Reach **Level 25** with any Character. ||
+| ![](https://imgur.com/LAX7FSN.png) | Zealous | Exceed the cap of **8,000** [Bloodpoints](https://deadbydaylight.fandom.com/wiki/Bloodpoints) in any scoring Category in a single Trial.<br/>Requires triggering the *"MAX"* Score Event in any Category. ||
+| ![](https://imgur.com/Okw6D6x.png) | Bloody Millionaire | Accumulate **1,000,000** [Bloodpoints](https://deadbydaylight.fandom.com/wiki/Bloodpoints).<br/>The points may be spent before reaching the total. ||
+| ![](https://imgur.com/7idhp3p.png) | Gifts for The Fog | Burn an **Ultra Rare** [Offering](https://deadbydaylight.fandom.com/wiki/Offering). ||
+| ![](https://imgur.com/1yXi961.png) | Happy Holidays | Open **100** Winter Gifts on the [Bloodweb](https://deadbydaylight.fandom.com/wiki/Bloodweb).<br/>Winter Gifts were a winter-themed variation of Mystery Boxes during the [Winter Solstices](https://deadbydaylight.fandom.com/wiki/Winter_Solstices).<br/>This Achievement can also be completed by opening [Mystery Boxes](https://deadbydaylight.fandom.com/wiki/Mystery_Boxes). ||
+| ![](https://imgur.com/XoD4Ba4.png) | Getting the Hang of It | Raise your *Rank* for the first time on either Killer or Survivor. ||
+| ![](https://imgur.com/LW2UK9L.png) | Skillful | Purchase **Tier III** of any [Perk](https://deadbydaylight.fandom.com/wiki/Perk) from the [Bloodweb](https://deadbydaylight.fandom.com/wiki/Bloodweb). ||
