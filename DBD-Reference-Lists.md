@@ -155,10 +155,10 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 | Image | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
-| ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with [**The Blight**]() using only his Unique Perks:<br/>• [Dragon's Grip]()<br/>• [Hex: Blood Favour]()<br/>• [Hex: Undying]() ||
-| ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with [**The Cannibal**]() using only his Unique Perks:<br/>• [Knock Out]()<br/>• [Barbecue & Chilli]()<br/>• [Franklin's Demise]() ||
-| ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with [**The Clown**]() using only his Unique Perks:<br/>• [Bamboozle]()<br/>• [Coulrophobia]()<br/>• [Pop Goes the Weasel]() ||
-| ![](https://imgur.com/7MzDTUe.png) | Adept Deathslinger | Achieve a *Merciless Victory* with [**The Deathslinger**]() using only his Unique Perks:<br/>• [Gearhead]()<br/>• [Dead Man's Switch]()<br/>• [Hex: Retribution]() ||
+| ![](https://imgur.com/XbtuAM3.png) | Adept Blight | Achieve a *Merciless Victory* with [**The Blight**](https://bit.ly/3gjgrVx) using only his Unique Perks:<br/>• [Dragon's Grip]()<br/>• [Hex: Blood Favour]()<br/>• [Hex: Undying]() ||
+| ![](https://imgur.com/gEoDmTd.png) | Adept Cannibal | Achieve a *Merciless Victory* with [**The Cannibal**](https://bit.ly/3g9fGOK) using only his Unique Perks:<br/>• [Knock Out]()<br/>• [Barbecue & Chilli]()<br/>• [Franklin's Demise]() ||
+| ![](https://imgur.com/DrfpVej.png) | Adept Clown | Achieve a *Merciless Victory* with [**The Clown**](https://bit.ly/3ibrjr1) using only his Unique Perks:<br/>• [Bamboozle]()<br/>• [Coulrophobia]()<br/>• [Pop Goes the Weasel]() ||
+| ![](https://imgur.com/7MzDTUe.png) | Adept Deathslinger | Achieve a *Merciless Victory* with [**The Deathslinger**](https://bit.ly/3yYwGzN) using only his Unique Perks:<br/>• [Gearhead]()<br/>• [Dead Man's Switch]()<br/>• [Hex: Retribution]() ||
 | ![](https://imgur.com/ZeydOKo.png) | Adept Demogorgon | Achieve a *Merciless Victory* with [**The Demogorgon**]() using only his Unique Perks:<br/>• [Surge]()<br/>• [Cruel Limits]()<br/>• [Mindbreaker]() ||
 | ![](https://imgur.com/eRhsJGR.png) | Adept Doctor | Achieve a *Merciless Victory* with [**The Doctor**]() using only his Unique Perks:<br/>• [Overwhelming Presence]()<br/>• [Monitor & Abuse]()<br/>• [Overcharge]() ||
 | ![](https://imgur.com/WVEI9Oy.png) | Adept Executioner | Achieve a *Merciless Victory* with [**The Executioner**]() using only his Unique Perks:<br/>• [Forced Penance]()<br/>• [Trail of Torment]()<br/>• [Deathbound]() ||
