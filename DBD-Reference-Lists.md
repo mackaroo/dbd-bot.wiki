@@ -212,7 +212,7 @@ There are currently **167** obtainable **Achievements** featured on the Steam (P
 
 ## Survivor-Specific 
 
-| Image | Achievement | Description | Obtained |
+| Image Icon | Achievement | Description | Obtained |
 |-------|-------------|-------------|:--------:|
 | ![](https://imgur.com/rs4pt4w.png) | Apt Survivor | Start a Trial with a full Load-out as a Survivor.<br/>(Equip 1 Item with 2 Add-ons, and 1 Offering before starting a Trial) | :heavy_check_mark: |
 | ![](https://imgur.com/nh29cOE.png) | Bodyguard | Take **30** *Protection Hits* while the Killer is carrying a Survivor. | :heavy_check_mark: |
