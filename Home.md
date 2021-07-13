@@ -1,6 +1,6 @@
 # Table of Contents
 * [Important Info](https://github.com/mackaroo/dbd-bot/wiki#important-info)
-* [Commands](https://github.com/mackaroo/dbd-bot/wiki#commands)
+* [Commands](https://github.com/mackaroo/dbd-bot/wiki/Commands)
   * [Characters](https://github.com/mackaroo/dbd-bot/wiki#characters)
   * [Add-ons](https://github.com/mackaroo/dbd-bot/wiki#add-ons)
   * [Emblems](https://github.com/mackaroo/dbd-bot/wiki#emblems)
