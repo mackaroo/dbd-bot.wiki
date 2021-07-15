@@ -1,5 +1,6 @@
 # Table of Contents
 * [Important Info](https://github.com/mackaroo/dbd-bot/wiki#important-info)
+* [Submit any feedback or feature requests](https://forms.gle/9DXqquBBLcjMsZ86A)
 * [Commands](https://github.com/mackaroo/dbd-bot/wiki/Commands)
   * [Characters](https://github.com/mackaroo/dbd-bot/wiki#characters)
   * [Add-ons](https://github.com/mackaroo/dbd-bot/wiki#add-ons)
