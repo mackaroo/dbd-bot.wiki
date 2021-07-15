@@ -17,5 +17,6 @@
 
 * Do not use spaces in arguments. Replace a space with a hyphen (-) when using the bot.
 * Please use the Killer's official in-game name. (i.e. Michael Myers = The Shape)
+* [Feel free to submit any feedback or feature requests: https://forms.gle/9DXqquBBLcjMsZ86A
 
 
