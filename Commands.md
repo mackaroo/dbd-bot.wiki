@@ -7,6 +7,34 @@
 * [Status Effects](https://github.com/mackaroo/dbd-bot/wiki/Commands#status-effects)
 * [Misc.](https://github.com/mackaroo/dbd-bot/wiki/Commands#misc)
 
+| Command  | Category |
+|----------|----------|
+| `.achievements` | Achievements |
+| `.addons {killer}` | Add-ons |
+| `.addons {item}` | Add-ons |
+| `.killer {killer}` | Character Info |
+| `.killers` | Character Info |
+| `.power {killer}` | Character Info |
+| `.survivor {survivor}` | Character Info | 
+| `.survivors` | Character Info |
+| `.emblem {emblem}` | Emblems |
+| `.emblems` | Emblems |
+| `.items` | Unlockables |
+| `.offerings` | Unlockables |
+| `.perks {character}` | Perks (or Unlockables) |
+| `.hex` | Perks (or Unlockables) |
+| `.perk {perk name}` | Perks (or Unlockables) |
+| `.allperks` | Perks (or Unlockables) |
+| `.categories` | Score Events |
+| `.deviousness {killer}` | Score Events |
+| `.category {score event category}` | Score Events |
+| `.{status-effect}` | Status Effects |
+| `.status-effects` | Status Effects |
+
+
+
+
+
 ## Characters
 
 | Command  | Description                  | Example  |
