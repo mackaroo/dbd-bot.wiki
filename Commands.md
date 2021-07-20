@@ -35,7 +35,8 @@
 | `.{status-effect}`                     | Status Effects         | • Check all commands to see if there's anything to add/change</br>• Need to add Nemesis things |
 | `.status-effects`                      | Status Effects         | • Check command to see if there's anything to add/change</br>• Need to add Nemesis things      |
 | Interactables command / Props command? | Interactables          | • Check command to see if there's anything to add/change                                       |
-| Trivia command?                        | Trivia                 |                                                                                                |
+| Trivia command                         | Trivia                 |                                                                                                |
+| `.power {killer}`                      | Character Info         | • Not completed                                                                                |
 
 
 
