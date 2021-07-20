@@ -16,6 +16,8 @@
   - Trapper (Bear Trap):
     - [ ] Reset Bear Trap
     - [ ] Survivor caught in Bear Trap
+  - Wraith (Wailing Bell):
+    - [ ] Cloak icon
 
 
 | Command                                | Category               | Notes                                                                                          |
