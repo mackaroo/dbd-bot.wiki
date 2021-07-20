@@ -11,6 +11,12 @@
   - [ ] Cat Block (Add to Haemorrhage command)
   - [ ] "Z" Block (Add to Haemorrhage command)
 
+- Add icon emotes for Killer Powers:
+  - Trapper (Bear Trap):
+    - [ ] Reset Bear Trap
+    - [ ] Survivor caught in Bear Trap
+
+
 | Command                                | Category               | Notes                                                                                          |
 | -------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------- |
 | `.achievements`                        | Achievements           | • Not completed                                                                                |
