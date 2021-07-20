@@ -7,6 +7,7 @@
 * [Status Effects](https://github.com/mackaroo/dbd-bot/wiki/Commands#status-effects)
 * [Misc.](https://github.com/mackaroo/dbd-bot/wiki/Commands#misc)
 
+- [ ] DOCTOR ADD-ONS DO NOT WORK. Character length is too long.
 - [ ] Emotes for The Nightmare's Add-ons
   - [ ] Cat Block (Add to Haemorrhage command)
   - [ ] "Z" Block (Add to Haemorrhage command)
